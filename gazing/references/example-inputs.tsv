@@ -1,0 +1,7 @@
+study	name	bytes	sha256	url	part
+epistylis	Epistylis_hentschel_genome.gff3	27075485	b0b818b294042b80feb0648be46c106bbfa3026d015442a7f1086720a61c2f0e	https://figshare.com/ndownloader/files/64132657	complete
+epistylis	Epistylis_hentscheli_genome.fasta	45096845	106826d0dbd410bf71564b68f7dc44ec4ff6697ac530fe93a690fa638b53518b	https://figshare.com/ndownloader/files/64130725	complete
+epistylis	SRR38064071.fastq.prefix	33554432	a744f25d2faaabe4aebd80c78358361b5644c59ffecd370d5f2e89cea356f20a	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR380/071/SRR38064071/SRR38064071_1.fastq.gz	prefix
+epistylis	SRR6486645.fastq.prefix	67108864	3fa1546d4633a001340dc50cec12524b42af337129a678e1062bb9cfa1ee1402	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR648/005/SRR6486645/SRR6486645_1.fastq.gz	prefix
+alternaria	GCA_014751505.1_ASM1475150v1_genomic.fna.gz	10699762	9cc7bf8b8b8620326b3d536e13ce7192ce4eed54696921d1900038731371fcba	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/751/505/GCA_014751505.1_ASM1475150v1/GCA_014751505.1_ASM1475150v1_genomic.fna.gz	complete
+campanella	Campanella_sinica.fa	60382065	a27b6080e1138362e2c289b03f8ef8f1adfbe223020299bdfb9b94739d84bfe6	https://figshare.com/ndownloader/files/64130572	complete

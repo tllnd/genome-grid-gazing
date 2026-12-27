@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Genome Grid | Echo and spacing</title>
+<style>
+:root{--foreground:#142c40;--muted:#e4eef2;--muted-foreground:#40576e;--primary:#284970;--primary-foreground:white;--viz-series-1:#00766f;--viz-series-2:#284970;--font-size-base:1rem}
+body{max-width:46rem;margin:4vh auto;padding:0 5%;font:1rem/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--foreground)}
+h2,h3{margin:0;line-height:1.3}.viz-controls{display:flex;flex-wrap:wrap;gap:1rem;margin:.5rem 0}
+label{flex:1;min-width:12rem;font-weight:600}select{display:block;color:inherit;font:inherit;font-weight:400;width:100%;margin-top:.35rem;padding:.5rem;background:white;border:1px solid #a1b8ca;border-radius:.35rem}
+.group{padding:1rem 0;border-top:1px solid #bad4da}.text-muted,p{color:var(--muted-foreground)}.text-small{font-size:clamp(.73rem,2.7vw,.95rem)}a{color:var(--primary)}
+</style>
+</head>
+<body>
+<p>GENOME GRID GAZING</p>
+<div id="echo-and-spacing" class="tabular-nums" role="group" aria-label="Separate controls for the audio echo and the spacing of positions on the graph">
+<style>
+#echo-and-spacing{display:grid;gap:calc(var(--font-size-base)*.85)}
+#echo-and-spacing .lane{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;position:relative}
+#echo-and-spacing .pulse{display:grid;text-align:center;gap:4px;grid-template-rows:auto 64px auto}
+#echo-and-spacing .well{align-self:stretch;display:flex;align-items:flex-end;justify-content:center}
+#echo-and-spacing .mark{width:56%;background:var(--viz-series-1)}
+#echo-and-spacing .num{padding:6px 0;position:relative;text-align:center;background:var(--muted);color:var(--foreground);font-weight:500;border-radius:6px}
+#echo-and-spacing .selected{background:var(--primary);color:var(--primary-foreground)}
+#echo-and-spacing .group{display:grid;gap:calc(var(--font-size-base)*.5)}
+#echo-and-spacing .chain{display:grid;grid-template-columns:repeat(4,1fr minmax(10px,.5fr)) 1fr;align-items:center}
+#echo-and-spacing .edge{height:2px;background:var(--viz-series-2)}
+#echo-and-spacing .edge-label{color:var(--muted-foreground);text-align:center}
+</style>
+<h2>Two operations at position 89</h2>
+<div class="viz-controls">
+<label class="form-label">Echo feedback<select class="form-select" id="echo-f"><option value="28">28% · original</option><option value="55">55%</option><option value="75" selected>75% · scan</option><option value="85">85%</option></select></label>
+<label class="form-label">Graph spacing<select class="form-select" id="echo-g"><option value="11">11 bases</option><option value="22" selected>22 bases · scan</option><option value="43">43 bases</option></select></label>
+</div>
+<div class="group">
+<h3>1 · Notes contributing to beat 89</h3>
+<div class="text-small text-muted">Last five positions · isolated amplitude relative to note 89</div>
+<div class="lane" aria-live="polite" id="echo-bars"></div>
+</div>
+<div class="group">
+<h3>2 · Processed beats grouped with beat 89</h3>
+<div id="echo-d" class="text-small text-muted" aria-live="polite"></div>
+<div class="chain" id="echo-chain"></div>
+</div>
+<script>
+(()=>{
+ const root=document.getElementById('echo-and-spacing');
+ const el=id=>root.querySelector('#echo-'+id);
+ const response={"28": [0.14, 0.78, 5.68, 22.22, 100.0], "55": [5.93, 11.17, 38.27, 64.71, 100.0], "75": [34.28, 37.95, 91.39, 108.21, 100.0], "85": [69.62, 62.17, 129.42, 133.25, 100.0]};
+ function block(kind,txt){
+   const node=document.createElement('div');
+   node.className=kind;node.textContent=txt;return node;
+ }
+ function drawEcho(){
+   const lane=el('bars');lane.replaceChildren();
+   response[el('f').value].forEach((v,i)=>{
+     const p=block('pulse',''),well=block('well',''),bar=block('mark','');
+     bar.style.height=(100*v/140)+'%';well.append(bar);
+     p.append(block('text-small',v+'%'),well,block('num'+(i===4?' selected':''),String(85+i)));
+     lane.append(p);
+   });
+ }
+ function drawChain(){
+   const d=Number(el('g').value),chain=el('chain');
+   chain.replaceChildren();
+   el('d').textContent='Five positions from one chain · '+d+' bases apart';
+   for(let i=-2;i<=2;i++){
+     if(i!==-2)chain.append(block('edge',''));
+     chain.append(block('num'+(i===0?' selected':''),String(89+i*d)));
+   }
+ }
+ el('f').addEventListener('change',drawEcho);
+ el('g').addEventListener('change',drawChain);
+ drawEcho();drawChain();
+})();
+</script>
+</div>
+
+<p>Feedback sets the fraction of amplitude retained on each 375 ms trip through the delay. Each beat lasts 500 ms. Overlapping echoes can make a previous note contribute more than the current note. The bars show the five most recent positions from the <a href="gazing/results/impulse-summary.tsv">isolated note measurements</a>.</p>
+<p>Graph spacing sets the distance between positions grouped together after the notes are measured. Changing it leaves the echo unchanged.</p>
+</body>
+</html>

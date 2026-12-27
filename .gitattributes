@@ -1,0 +1,6 @@
+*.pdf binary
+*.png binary
+
+# Preserve input checksums and empty trailing fields.
+*.tsv -text whitespace=-blank-at-eol
+*.csv -text whitespace=-blank-at-eol

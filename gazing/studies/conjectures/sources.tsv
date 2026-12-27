@@ -1,0 +1,11 @@
+name	bytes	sha256	file_mtime_utc	url
+Epistylis_hentschel_genome.gff3	27075485	b0b818b294042b80feb0648be46c106bbfa3026d015442a7f1086720a61c2f0e	2026-12-18T20:10:22.804390+00:00	https://figshare.com/ndownloader/files/64132657
+Epistylis_hentscheli_genome.fasta	45096845	106826d0dbd410bf71564b68f7dc44ec4ff6697ac530fe93a690fa638b53518b	2026-12-18T20:10:22.853789+00:00	https://figshare.com/ndownloader/files/64130725
+GCA_045613865.1_ASM4561386v1_genomic.fna.gz	573885	645b90b83c50d0ea3ff072f33b39814933f417547f3ad675d2aecdb08e473233	2026-12-18T20:10:22.855016+00:00	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/045/613/865/GCA_045613865.1_ASM4561386v1/GCA_045613865.1_ASM4561386v1_genomic.fna.gz
+GCF_000163055.2_ASM16305v2_genomic.fna.gz	732479	2f2c0245e1f2d3fbb00d66b2134773a1745d12be3b56947710ade829f935c425	2026-12-18T20:10:22.856091+00:00	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/163/055/GCF_000163055.2_ASM16305v2/GCF_000163055.2_ASM16305v2_genomic.fna.gz
+GCF_000163055.2_ASM16305v2_genomic.gff.gz	164968	56c2ca18d6d28cfc07af7101495150e8b74250b4b952332416755dc8b7854730	2026-12-18T20:10:22.859778+00:00	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/163/055/GCF_000163055.2_ASM16305v2/GCF_000163055.2_ASM16305v2_genomic.gff.gz
+SRR6486645.contigs.fa.zst	15215796	0ee002e46121f43b44e345575595141ce4dd05cf75a151bbd23fb74b3cf8fae5	2026-12-18T20:18:51.933144+00:00	https://s3.amazonaws.com/logan-pub/c/SRR6486645/SRR6486645.contigs.fa.zst
+dependencies/archspec-0.2.5-py3-none-any.whl	76161	604bd4115cb4c18e50a22a9b4a1e516706712263790d7d2994aaa595e70082f6	2026-12-18T20:13:48.016905+00:00	https://pypi.org/project/archspec/0.2.5/
+dependencies/pyrodigal-3.6.3-cp313-cp313-macosx_11_0_arm64.whl	2875558	b8f4dc8da087196a531bb7b93ef81a5c48eae576a58758f95cec8c9b6775ee8a	2026-12-18T20:13:48.016378+00:00	https://pypi.org/project/pyrodigal/3.6.3/
+rmsk.txt.gz	155633856	db60e6aa7ac175f8f5465cd01b48b550e67e1fb0fd828608d8343481867bb276	2026-12-18T20:10:22.979003+00:00	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/rmsk.txt.gz
+wgEncodeGencodeCompV44.txt.gz	10582977	0c3093a4f6ece3daa2e9e84afe85854feb7bc4912a730a8aa1247c8f7266d40c	2026-12-18T20:10:22.991845+00:00	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/wgEncodeGencodeCompV44.txt.gz

@@ -1,0 +1,19 @@
+01-Alternaria.png
+
+Each colored square represents one DNA base in the fungus Alternaria alternata Z7. Wrapping the sequence into rows of 68 bases aligns 21 predicted three-base exons in the outlined columns. An assembled RNA sequence matched the 63 bases they would form when joined. Trained on the ciliate Epistylis, the DNA and echo graph models both put a window in this array first among 267,774 overlapping fungal windows. This test concerns one known array.
+
+02-Echo.png
+
+RNA-supported arrays among the top 100 calls per method. In Epistylis hentscheli, the direct DNA graph found 11, the musical echo graph 45, and a structural search prioritizing longer arrays 65. In Campanella sinica the counts were 3, 14, and 63. The echo improved yield 4.1-fold and 4.7-fold relative to the direct graph at a fixed 22-base spacing. The structural ranking was an exploratory comparison. RNA support includes matching reads or assembled transcripts.
+
+03-Stop-codons.png
+
+Across 469 Campanella umbellaria array family representatives, joining predicted one- and two-base exons gave 5 TGA stops against 56.4 expected after shuffling within exon length classes, a 91% depletion. The two other frames gave 55 versus 47.0 expected and 109 versus 95.3. Only the proposed frame showed a shortage of stops. The available RNA sample was a poor match for the genome and yielded no matching joins. Protein production remains unconfirmed.
+
+04-Retraining.png
+
+Exploratory test of why the Epistylis-trained echo model ranked the fungal array first. Removing 58 of 200 ciliate training arrays in which three consecutive units spanned 68 bases dropped its rank to 36,197. In 20 random removals matched for the number of arrays and their training window counts, the median rank was 2.5 and the worst was 127. Each dot is one retrained model. The horizontal rank axis is logarithmic. Other traits shared by those 58 arrays could explain part of the change.
+
+05-Epistylis.png
+
+E-045 on the minus strand of Epistylis hentscheli tig00000571 contains the unique 66-base DNA segment in Supplementary Figure 9g of Yoon and colleagues. Its 56 predicted introns leave 55 one- or two-nucleotide internal exons. The stacked bars count distinct read identifiers covering each of the 83 joined positions via exact 30-nucleotide probes. In sampled first mates, 68 reads from SRR38064071 and five from SRR6486645 support some part of the join. Fifteen and one respectively span all 83 nucleotides, representing 15 distinct read sequences. SRR6486645 is identified only as Epistylis sp.

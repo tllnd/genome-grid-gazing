@@ -1,0 +1,7 @@
+id	ref	status	interpretation
+237	P	positive	Held-out phase signal and repeat-mask sensitivity. Physical cause unresolved.
+177	S	broad_negative_directed_positive	Directed repeat retrieval and upward flanking skew. One draft assembly.
+1	E	broad_negative_directed_positive	Structural candidates, frame depletion and secondary RNA-assembly matches. Two-read validation unavailable.
+25	H	first_rank	One preselected ORF. Protein expression untested.
+220	H	unremarkable	One preselected ERV-associated ORF.
+281	H	inconclusive	One preselected variant. Opposite signs in the two channels.

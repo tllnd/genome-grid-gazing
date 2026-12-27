@@ -1,0 +1,1454 @@
+key	taxon	record	start0	end0	strand	units	family	ambiguous	echo_rank	DNA_graph_rank	raw_DNA_90nt_reads	status	eligible_join_words	RNA_words	raw_words	assembled_words	raw_read_IDs	full_join_read_IDs	full_join_distinct_sequences
+E-000	Epistylis hentscheli	tig00000021	61820	62041	+	10	E-0	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-001	Epistylis hentscheli	tig00000021	62043	62365	+	15	E-1	1	98		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-002	Epistylis hentscheli	tig00000021	62371	62720	+	16	E-2	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-003	Epistylis hentscheli	tig00000026	34505	34886	+	17	E-3	0	87		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-004	Epistylis hentscheli	tig00000026	38951	39341	+	18	E-4	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-005	Epistylis hentscheli	tig00000055	33797	34277	+	22	E-5	0			NA	DNA + raw RNA	2	2	2	2	5	5	5
+E-006	Epistylis hentscheli	tig00000055	34290	34720	+	20	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-007	Epistylis hentscheli	tig00000055	40027	41844	+	84	E-5	0			NA	DNA + raw RNA	35	35	35	35	31	1	1
+E-008	Epistylis hentscheli	tig00000055	65900	66464	-	26	E-5	0			NA	DNA - no RNA match	2	0	0	0	0	0	0
+E-009	Epistylis hentscheli	tig00000055	66477	67867	-	64	E-5	0	23		NA	DNA + raw RNA	35	34	34	34	12	0	0
+E-010	Epistylis hentscheli	tig00000055	71532	72048	-	24	E-5	0			NA	DNA + raw RNA	2	2	2	1	7	6	6
+E-011	Epistylis hentscheli	tig00000055	72061	72540	-	22	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-012	Epistylis hentscheli	tig00000055	93890	94254	-	17	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-013	Epistylis hentscheli	tig00000055	94398	95307	-	42	E-5	0	61		NA	DNA + raw RNA	22	22	22	22	176	129	60
+E-014	Epistylis hentscheli	tig00000078	78036	78450	+	19	E-14	1		55	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-015	Epistylis hentscheli	tig00000086	11395	11701	-	14	E-15	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-016	Epistylis hentscheli	tig00000086	41578	42522	-	44	E-16	0			NA	DNA - no RNA match	24	0	0	0	0	0	0
+E-017	Epistylis hentscheli	tig00000086	57045	57688	-	30	E-16	0			NA	DNA + assembled RNA	10	10	0	10	0	1	1
+E-018	Epistylis hentscheli	tig00000110	16643	16880	-	11	E-18	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-019	Epistylis hentscheli	tig00000207	27949	28244	+	13	E-19	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-020	Epistylis hentscheli	tig00000207	28245	28794	+	25	E-20	0	65		NA	DNA - no RNA match	5	0	0	0	0	0	0
+E-021	Epistylis hentscheli	tig00000211	8837	9053	+	10	E-21	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-022	Epistylis hentscheli	tig00000213	48188	49441	+	57	E-22	0	4	2	NA	DNA + raw RNA	37	37	37	37	15	0	0
+E-023	Epistylis hentscheli	tig00000245	6613	7136	-	24	E-23	0	96		NA	DNA + assembled RNA	4	4	0	4	0	0	0
+E-024	Epistylis hentscheli	tig00000245	7142	7449	-	14	E-23	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-025	Epistylis hentscheli	tig00000245	7455	7805	-	16	E-23	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-026	Epistylis hentscheli	tig00000245	7811	8291	-	22	E-23	0			NA	DNA + assembled RNA	2	2	0	2	0	1	1
+E-027	Epistylis hentscheli	tig00000245	8297	8733	-	20	E-23	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-028	Epistylis hentscheli	tig00000245	8739	9219	-	22	E-28	0			NA	DNA - below RNA threshold	2	0	0	0	0	1	1
+E-029	Epistylis hentscheli	tig00000245	25035	26073	+	48	E-5	0	35		NA	DNA + raw RNA	28	28	28	28	11	5	5
+E-030	Epistylis hentscheli	tig00000250	27259	27673	-	19	E-14	1		59	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-031	Epistylis hentscheli	tig00000279	10288	11158	+	40	E-5	0	29		NA	DNA + raw RNA	20	1	1	0	2	2	2
+E-032	Epistylis hentscheli	tig00000279	39042	41542	+	116	E-5	0	80		NA	DNA + raw RNA	65	50	50	50	9	0	0
+E-033	Epistylis hentscheli	tig00000318	35765	36459	+	32	E-33	1	12	63	NA	DNA - no RNA match	12	0	0	0	0	0	0
+E-034	Epistylis hentscheli	tig00000318	36463	36810	+	16	E-34	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-035	Epistylis hentscheli	tig00000336	22425	23964	+	70	E-35	0	43	43	NA	DNA + raw RNA	50	50	50	50	100	3	3
+E-036	Epistylis hentscheli	tig00000336	23980	24225	+	11	E-36	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-037	Epistylis hentscheli	tig00000343	3992	4378	-	18	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-038	Epistylis hentscheli	tig00000343	4391	4871	-	22	E-38	0			NA	DNA + raw RNA	2	2	2	2	15	15	11
+E-039	Epistylis hentscheli	tig00000343	25718	26197	+	22	E-5	0			NA	DNA + raw RNA	1	1	1	1	80	80	62
+E-040	Epistylis hentscheli	tig00000343	26213	26685	+	22	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-041	Epistylis hentscheli	tig00000343	26701	27216	+	24	E-5	0			NA	DNA + raw RNA	2	2	2	2	295	115	86
+E-042	Epistylis hentscheli	tig00000457	45002	45283	+	13	E-42	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-043	Epistylis hentscheli	tig00000504	24771	25076	+	14	E-43	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-044	Epistylis hentscheli	tig00000547	35874	37514	+	76	E-5	0	27		NA	DNA + raw RNA	24	24	24	24	6	1	1
+E-045	Epistylis hentscheli	tig00000571	4051	5262	-	56	E-5	0	69		NA	DNA + raw RNA	36	36	36	36	73	16	15
+E-046	Epistylis hentscheli	tig00000571	29263	31379	-	98	E-5	0			NA	DNA + raw RNA	60	60	60	60	44	0	0
+E-047	Epistylis hentscheli	tig00000583	27017	27449	+	20	E-47	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-048	Epistylis hentscheli	tig00000583	27454	27739	+	13	E-48	0	42		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-049	Epistylis hentscheli	tig00000584	2048	2397	+	16	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-050	Epistylis hentscheli	tig00000584	2397	2718	+	15	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-051	Epistylis hentscheli	tig00000584	2763	3600	+	39	E-5	0	53		NA	DNA + raw RNA	19	19	19	19	33	8	8
+E-052	Epistylis hentscheli	tig00000584	9118	9685	+	26	E-5	0	63		NA	DNA + raw RNA	6	6	6	0	3	3	3
+E-053	Epistylis hentscheli	tig00000584	11667	12535	-	40	E-53	0	46		NA	DNA + raw RNA	20	20	20	0	6	2	2
+E-054	Epistylis hentscheli	tig00000598	35405	35621	-	10	E-54	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-055	Epistylis hentscheli	tig00000598	35624	36045	-	19	E-55	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-056	Epistylis hentscheli	tig00000635	9724	9966	-	11	E-5	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-057	Epistylis hentscheli	tig00000635	29937	30293	-	16	E-23	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-058	Epistylis hentscheli	tig00000635	30299	30693	-	18	E-23	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-059	Epistylis hentscheli	tig00000635	30699	31049	-	16	E-23	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-060	Epistylis hentscheli	tig00000635	31055	31406	-	16	E-23	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-061	Epistylis hentscheli	tig00000635	31412	31762	-	16	E-23	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-062	Epistylis hentscheli	tig00000635	31768	32118	-	16	E-23	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-063	Epistylis hentscheli	tig00000679	41091	42647	-	72	E-5	0	28		NA	DNA + raw RNA	34	34	34	34	416	5	5
+E-064	Epistylis hentscheli	tig00000699	12131	12373	-	11	E-64	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-065	Epistylis hentscheli	tig00000699	12396	12701	-	14	E-65	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-066	Epistylis hentscheli	tig00000699	12739	13000	-	12	E-66	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-067	Epistylis hentscheli	tig00000699	36733	37411	-	31	E-67	1	37	84	NA	DNA + assembled RNA	11	9	0	9	0	0	0
+E-068	Epistylis hentscheli	tig00000815	3673	3958	+	13	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-069	Epistylis hentscheli	tig00000815	3959	8967	+	233	E-5	0			NA	DNA + assembled RNA	32	30	0	30	0	0	0
+E-070	Epistylis hentscheli	tig00000839	21420	21637	-	10	E-70	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-071	Epistylis hentscheli	tig00000887	19832	21435	+	74	E-5	0	47		NA	DNA + raw RNA	51	49	49	0	12	0	0
+E-072	Epistylis hentscheli	tig00000975	5253	5556	+	14	E-72	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-073	Epistylis hentscheli	tig00000975	5568	5825	+	12	E-72	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-074	Epistylis hentscheli	tig00000975	5843	6622	+	36	E-72	0	54		NA	DNA + assembled RNA	16	16	0	16	0	0	0
+E-075	Epistylis hentscheli	tig00000975	42971	44022	+	48	E-75	0	15	64	NA	DNA - no RNA match	28	0	0	0	0	0	0
+E-076	Epistylis hentscheli	tig00001101	325	571	-	11	E-76	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-077	Epistylis hentscheli	tig00001101	579	885	-	14	E-77	0	58		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-078	Epistylis hentscheli	tig00001101	1131	1437	-	14	E-77	0		60	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-079	Epistylis hentscheli	tig00001101	1683	1989	-	14	E-77	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-080	Epistylis hentscheli	tig00001101	2235	2541	-	14	E-77	0	85		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-081	Epistylis hentscheli	tig00001271	17315	18074	+	34	E-81	1			NA	DNA + assembled RNA	14	8	0	8	0	0	0
+E-082	Epistylis hentscheli	tig00001275	10132	10378	+	11	E-82	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-083	Epistylis hentscheli	tig00001307	13121	13381	+	12	E-83	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-084	Epistylis hentscheli	tig00001307	18878	19189	+	14	E-84	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-085	Epistylis hentscheli	tig00001311	11387	11860	-	22	E-5	0			NA	DNA + raw RNA	2	2	2	0	2	2	2
+E-086	Epistylis hentscheli	tig00001311	12069	12459	-	18	E-5	0		37	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-087	Epistylis hentscheli	tig00001311	12475	12870	-	18	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-088	Epistylis hentscheli	tig00001311	35555	36116	+	26	E-5	0			NA	DNA + raw RNA	6	6	6	6	7	6	6
+E-089	Epistylis hentscheli	tig00001311	36132	36432	+	14	E-5	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-090	Epistylis hentscheli	tig00001311	36445	36788	+	16	E-5	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-091	Epistylis hentscheli	tig00001311	36801	37274	+	22	E-5	0			NA	DNA + raw RNA	2	2	2	2	82	81	60
+E-092	Epistylis hentscheli	tig00001318	6372	7218	+	39	E-92	0	86		NA	DNA + raw RNA	19	19	11	19	3	0	0
+E-093	Epistylis hentscheli	tig00001319	24797	25261	+	21	E-5	0	51		NA	DNA + assembled RNA	1	1	0	1	0	1	1
+E-094	Epistylis hentscheli	tig00001319	25276	25816	+	25	E-94	0			NA	DNA + assembled RNA	5	5	0	5	0	1	1
+E-095	Epistylis hentscheli	tig00001319	27255	27906	-	30	E-5	0	84		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-096	Epistylis hentscheli	tig00001331	18695	18962	-	12	E-96	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-097	Epistylis hentscheli	tig00001331	19261	19566	-	14	E-97	1		74	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-098	Epistylis hentscheli	tig00001348	34043	35554	-	70	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-099	Epistylis hentscheli	tig00001348	39048	40559	-	70	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-100	Epistylis hentscheli	tig00001357	42895	43422	-	24	E-100	0	91		NA	DNA + raw RNA	4	4	4	4	3	2	2
+E-101	Epistylis hentscheli	tig00001375	32604	33198	-	27	E-101	0			NA	DNA + assembled RNA	7	7	0	7	0	1	1
+E-102	Epistylis hentscheli	tig00001377	21194	21765	-	26	E-102	1	18	51	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-103	Epistylis hentscheli	tig00001380	3564	4000	+	20	E-5	0	25		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-104	Epistylis hentscheli	tig00001380	4013	4743	+	34	E-5	1			NA	DNA + raw RNA	14	14	14	14	131	82	52
+E-105	Epistylis hentscheli	tig00001380	4756	5357	+	28	E-5	0			NA	DNA + raw RNA	8	8	8	8	115	91	58
+E-106	Epistylis hentscheli	tig00001384	29565	30318	-	35	E-16	0			NA	DNA - no RNA match	15	0	0	0	0	0	0
+E-107	Epistylis hentscheli	tig00001395	3442	3789	-	16	E-107	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-108	Epistylis hentscheli	tig00001395	3834	4045	-	10	E-108	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-109	Epistylis hentscheli	tig00001395	4269	4613	-	16	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-110	Epistylis hentscheli	tig00001395	11506	11764	+	12	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-111	Epistylis hentscheli	tig00001395	11777	11988	+	10	E-108	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-112	Epistylis hentscheli	tig00001395	12033	12380	+	16	E-107	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-113	Epistylis hentscheli	tig00001653	22474	22777	-	14	E-113	0	71		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-114	Epistylis hentscheli	tig00001653	23039	23342	-	14	E-113	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-115	Epistylis hentscheli	tig00001653	23682	23985	-	14	E-113	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-116	Epistylis hentscheli	tig00001653	24247	24557	-	14	E-113	0	52		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-117	Epistylis hentscheli	tig00001661	12566	13137	+	26	E-102	1	19	33	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-118	Epistylis hentscheli	tig00001800	37817	40321	+	116	E-5	0	24		NA	DNA + raw RNA	96	89	89	52	102	0	0
+E-119	Epistylis hentscheli	tig00001800	40341	41522	+	55	E-5	1	89		NA	DNA + raw RNA	35	28	28	28	93	0	0
+E-120	Epistylis hentscheli	tig00001814	4852	5377	+	24	E-120	0			NA	DNA - no RNA match	4	0	0	0	0	0	0
+E-121	Epistylis hentscheli	tig00001825	22483	23581	+	51	E-5	0	77		NA	DNA + raw RNA	31	31	31	31	31	12	9
+E-122	Epistylis hentscheli	tig00001896	22671	23741	+	49	E-122	1	8	11	NA	DNA + assembled RNA	29	3	0	3	0	0	0
+E-123	Epistylis hentscheli	tig00001896	28788	30016	+	56	E-123	0	2	5	NA	DNA - no RNA match	36	0	0	0	0	0	0
+E-124	Epistylis hentscheli	tig00001896	30060	31262	+	54	E-123	0	6		NA	DNA - below RNA threshold	34	0	0	0	0	0	0
+E-125	Epistylis hentscheli	tig00001896	32374	32600	+	10	E-125	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-126	Epistylis hentscheli	tig00001907	18942	21405	-	114	E-126	0			NA	DNA + assembled RNA	93	93	0	93	0	0	0
+E-127	Epistylis hentscheli	tig00001925	7945	8252	+	14	E-127	1	72		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-128	Epistylis hentscheli	tig00002010	19170	19500	+	15	E-128	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-129	Epistylis hentscheli	tig00002010	19574	19904	+	15	E-128	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-130	Epistylis hentscheli	tig00002010	19978	20308	+	15	E-128	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-131	Epistylis hentscheli	tig00002010	20382	20712	+	15	E-128	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-132	Epistylis hentscheli	tig00002010	20786	21116	+	15	E-128	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-133	Epistylis hentscheli	tig00002045	25315	26173	+	40	E-16	0			NA	DNA - below RNA threshold	20	0	0	0	0	0	0
+E-134	Epistylis hentscheli	tig00002045	29529	30645	-	52	E-16	0			NA	DNA + assembled RNA	31	4	0	4	0	0	0
+E-135	Epistylis hentscheli	tig00002046	34475	35222	-	34	E-135	0	76		NA	DNA + raw RNA	14	14	3	14	4	2	2
+E-136	Epistylis hentscheli	tig00002147	777	1032	+	12	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-137	Epistylis hentscheli	tig00002147	1045	1474	+	20	E-5	0		67	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-138	Epistylis hentscheli	tig00002147	1539	1757	+	10	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-139	Epistylis hentscheli	tig00002147	3461	3940	-	22	E-5	0			NA	DNA + assembled RNA	2	2	0	2	0	0	0
+E-140	Epistylis hentscheli	tig00002147	3940	4553	-	28	E-5	1	44		NA	DNA - no RNA match	8	0	0	0	0	0	0
+E-141	Epistylis hentscheli	tig00002147	7354	8008	+	30	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-142	Epistylis hentscheli	tig00002170	19442	19705	-	12	E-142	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-143	Epistylis hentscheli	tig00002170	19710	20080	-	17	E-143	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-144	Epistylis hentscheli	tig00002170	20953	21216	-	12	E-142	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-145	Epistylis hentscheli	tig00002170	21221	21591	-	17	E-143	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-146	Epistylis hentscheli	tig00002301	7784	9897	+	98	E-5	0	57		NA	DNA + raw RNA	58	58	58	58	130	1	1
+E-147	Epistylis hentscheli	tig00002301	13186	14697	+	70	E-5	0	20		NA	DNA + raw RNA	49	49	41	49	24	0	0
+E-148	Epistylis hentscheli	tig00002301	32899	34416	-	70	E-5	0	56		NA	DNA + assembled RNA	41	24	0	24	0	0	0
+E-149	Epistylis hentscheli	tig00002337	3655	4645	+	45	E-149	0	39	29	NA	DNA + assembled RNA	25	25	0	25	0	0	0
+E-150	Epistylis hentscheli	tig00002433	7094	9467	+	110	E-5	0	93		NA	DNA + raw RNA	90	90	90	90	56	0	0
+E-151	Epistylis hentscheli	tig00002436	31042	31340	+	13	E-151	0	70		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-152	Epistylis hentscheli	tig00002596	9639	9854	-	10	E-152	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-153	Epistylis hentscheli	tig00002596	10109	10324	-	10	E-152	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-154	Epistylis hentscheli	tig00002596	10524	10804	-	13	E-152	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-155	Epistylis hentscheli	tig00002596	11059	11274	-	10	E-152	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-156	Epistylis hentscheli	tig00002596	11430	11710	-	13	E-152	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-157	Epistylis hentscheli	tig00002596	11866	12146	-	13	E-152	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-158	Epistylis hentscheli	tig00002596	12401	12616	-	10	E-152	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-159	Epistylis hentscheli	tig00002596	12772	13059	-	13	E-152	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-160	Epistylis hentscheli	tig00002666	7706	7926	+	10	E-160	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-161	Epistylis hentscheli	tig00002666	7929	8210	+	13	E-161	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-162	Epistylis hentscheli	tig00002666	8239	8502	+	12	E-162	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-163	Epistylis hentscheli	tig00002666	8506	8750	+	11	E-163	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-164	Epistylis hentscheli	tig00002666	8944	9230	+	13	E-164	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-165	Epistylis hentscheli	tig00002666	10031	10542	-	23	E-165	0	81		NA	DNA + raw RNA	3	3	1	3	2	0	0
+E-166	Epistylis hentscheli	tig00002666	10712	11049	-	15	E-166	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-167	Epistylis hentscheli	tig00002666	11122	11381	-	12	E-167	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-168	Epistylis hentscheli	tig00002666	11617	12082	-	21	E-168	1			NA	DNA + raw RNA	1	1	1	1	3	3	2
+E-169	Epistylis hentscheli	tig00002666	12087	12439	-	16	E-169	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-170	Epistylis hentscheli	tig00002743	5293	6323	-	48	E-170	0	68		NA	DNA + raw RNA	28	28	3	28	2	0	0
+E-171	Epistylis hentscheli	tig00002873	468	2840	-	110	E-5	0			NA	DNA + raw RNA	81	2	2	0	3	0	0
+E-172	Epistylis hentscheli	tig00003236	12773	12993	-	10	E-172	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-173	Epistylis hentscheli	tig00003258	14883	15214	+	15	E-173	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-174	Epistylis hentscheli	tig00003258	15428	15954	+	24	E-174	0	13	30	NA	DNA - no RNA match	4	0	0	0	0	0	0
+E-175	Epistylis hentscheli	tig00003305	10123	10511	-	18	E-175	1	73		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-176	Epistylis hentscheli	tig00003305	14469	15027	+	25	E-176	0	92	90	NA	DNA + raw RNA	5	5	5	5	53	48	40
+E-177	Epistylis hentscheli	tig00003337	11664	12250	+	27	E-5	1	38		NA	DNA - no RNA match	7	0	0	0	0	0	0
+E-178	Epistylis hentscheli	tig00003337	12254	12513	+	12	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-179	Epistylis hentscheli	tig00003337	20391	20872	+	22	E-179	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-180	Epistylis hentscheli	tig00003337	20885	21408	+	24	E-180	0	17	8	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-181	Epistylis hentscheli	tig00003485	15145	15478	-	15	E-181	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-182	Epistylis hentscheli	tig00003485	17599	17931	-	15	E-181	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-183	Epistylis hentscheli	tig00003485	25545	25878	-	15	E-181	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-184	Epistylis hentscheli	tig00003672	14471	16079	+	74	E-5	0	14	9	NA	DNA + raw RNA	54	54	54	54	61	0	0
+E-185	Epistylis hentscheli	tig00003672	30025	31060	-	48	E-5	0	31		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-186	Epistylis hentscheli	tig00003679	12715	12939	-	10	E-186	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-187	Epistylis hentscheli	tig00003679	14069	14660	-	27	E-187	0	60	98	NA	DNA + raw RNA	7	7	7	7	10	8	7
+E-188	Epistylis hentscheli	tig00003791	0	480	-	22	E-188	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-189	Epistylis hentscheli	tig00003791	489	1012	-	24	E-188	0			NA	DNA + raw RNA	2	2	2	2	9	4	4
+E-190	Epistylis hentscheli	tig00003791	1021	1372	-	16	E-188	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-191	Epistylis hentscheli	tig00004003	8901	9936	+	48	E-5	0	30		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-192	Epistylis hentscheli	tig00004315	3355	3598	-	11	E-192	0	94		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-193	Epistylis hentscheli	tig00004567	2534	3400	+	40	E-5	0	62		NA	DNA + raw RNA	20	20	20	20	43	26	19
+E-194	Epistylis hentscheli	tig00005223	5290	5943	-	30	E-194	0	32	80	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-195	Epistylis hentscheli	tig00005223	6068	6721	-	30	E-194	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-196	Epistylis hentscheli	tig00005223	6846	7499	-	30	E-194	0	33		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-197	Epistylis hentscheli	tig00005223	7624	8277	-	30	E-194	0		81	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-198	Epistylis hentscheli	tig00005233	394	1697	-	60	E-198	0	64	27	NA	DNA + assembled RNA	40	40	0	40	0	0	0
+E-199	Epistylis hentscheli	tig00005421	3715	5398	+	78	E-5	0	41		NA	DNA + raw RNA	45	45	45	45	8	0	0
+E-200	Epistylis hentscheli	tig00005498	5750	6171	-	19	E-200	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-201	Epistylis hentscheli	tig00005498	6368	6802	-	20	E-201	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-202	Epistylis hentscheli	tig00005681	5494	6227	-	34	E-5	0	26		NA	DNA - no RNA match	14	0	0	0	0	0	0
+E-203	Epistylis hentscheli	tig00005681	6240	6584	-	16	E-5	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-204	Epistylis hentscheli	tig00005681	6597	7076	-	22	E-5	0			NA	DNA - no RNA match	2	0	0	0	0	0	0
+E-205	Epistylis hentscheli	tig00006019	20900	22877	+	92	E-5	0			NA	DNA + raw RNA	14	14	14	14	95	0	0
+E-206	Epistylis hentscheli	tig00006019	22877	23091	+	10	E-206	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-207	Epistylis hentscheli	tig00006112	7705	7925	+	10	E-160	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-208	Epistylis hentscheli	tig00006112	7928	8209	+	13	E-161	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-209	Epistylis hentscheli	tig00006112	8238	8500	+	12	E-162	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-210	Epistylis hentscheli	tig00006112	8504	8748	+	11	E-163	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-211	Epistylis hentscheli	tig00006112	8944	9230	+	13	E-164	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-212	Epistylis hentscheli	tig00006226	19738	21037	+	60	E-5	0	48		NA	DNA - no RNA match	40	0	0	0	0	0	0
+E-213	Epistylis hentscheli	tig00006378	18984	19267	-	13	E-213	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-214	Epistylis hentscheli	tig00006378	19850	20527	-	31	E-214	1	67		NA	DNA + assembled RNA	11	9	0	9	0	0	0
+E-215	Epistylis hentscheli	tig00006468	15098	15586	+	22	E-179	0	83	100	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-216	Epistylis hentscheli	tig00006468	15599	16420	+	38	E-216	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-217	Epistylis hentscheli	tig00006468	16433	17254	+	38	E-216	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-218	Epistylis hentscheli	tig00006468	17267	17791	+	24	E-180	0	59	10	NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-219	Epistylis hentscheli	tig00006521	408	1034	-	29	E-5	0			NA	DNA + raw RNA	9	9	9	9	15	10	9
+E-220	Epistylis hentscheli	tig00006521	1154	1938	-	36	E-5	0	49		NA	DNA + raw RNA	16	16	16	16	28	11	10
+E-221	Epistylis hentscheli	tig00006521	14487	15138	+	30	E-5	0	55		NA	DNA + raw RNA	10	10	10	10	157	98	65
+E-222	Epistylis hentscheli	tig00006521	17397	17657	+	12	E-222	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-223	Epistylis hentscheli	tig00006521	17816	18074	+	12	E-223	0	50		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-224	Epistylis hentscheli	tig00006521	18077	18338	+	12	E-224	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-225	Epistylis hentscheli	tig00006521	18523	18836	+	14	E-225	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-226	Epistylis hentscheli	tig00006521	18839	19283	+	20	E-226	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-227	Epistylis hentscheli	tig00006521	19725	19951	+	10	E-227	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-228	Epistylis hentscheli	tig00006687	22748	23075	+	15	E-228	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-229	Epistylis hentscheli	tig00006687	23079	23341	+	12	E-229	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-230	Epistylis hentscheli	tig00006700	10120	10592	+	22	E-5	0			NA	DNA + raw RNA	2	2	2	2	111	108	68
+E-231	Epistylis hentscheli	tig00006700	10605	11210	+	28	E-5	0	21		NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-232	Epistylis hentscheli	tig00006700	11223	11828	+	28	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-233	Epistylis hentscheli	tig00006700	11841	12055	+	10	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-234	Epistylis hentscheli	tig00006700	12068	12927	+	40	E-5	0	90		NA	DNA + raw RNA	20	20	20	20	116	56	38
+E-235	Epistylis hentscheli	tig00006862	41782	42266	-	22	E-235	0	100		NA	DNA + assembled RNA	2	2	0	2	0	0	0
+E-236	Epistylis hentscheli	tig00006895	11371	13196	+	83	E-123	1	3	3	NA	DNA - no RNA match	18	0	0	0	0	0	0
+E-237	Epistylis hentscheli	tig00007459	1853	5710	-	178	E-5	1	10	41	NA	DNA + raw RNA	44	44	44	44	74	0	0
+E-238	Epistylis hentscheli	tig00007800	15400	15718	-	14	E-238	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-239	Epistylis hentscheli	tig00007800	15731	15972	-	11	E-239	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-240	Epistylis hentscheli	tig00007919	11251	11516	+	12	E-240	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-241	Epistylis hentscheli	tig00007919	11529	12175	+	30	E-5	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-242	Epistylis hentscheli	tig00007919	12188	12834	+	30	E-5	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-243	Epistylis hentscheli	tig00007919	12847	13493	+	30	E-5	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-244	Epistylis hentscheli	tig00007919	13506	14152	+	30	E-5	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-245	Epistylis hentscheli	tig00007919	14165	14469	+	14	E-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+E-246	Epistylis hentscheli	tig00007949	13852	14446	+	27	E-246	0	45	18	NA	DNA + raw RNA	7	7	7	7	2	2	2
+E-247	Epistylis hentscheli	tig00008190	504	1159	-	30	E-247	0			NA	DNA + raw RNA	10	10	10	10	2	2	2
+C-000	Campanella sinica	tig00000030	140947	141181	+	10	C-0	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-001	Campanella sinica	tig00000050	5366	5675	+	14	C-1	0	4		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-002	Campanella sinica	tig00000050	76727	77072	+	15	C-2	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-003	Campanella sinica	tig00000050	77074	77377	+	13	C-3	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-004	Campanella sinica	tig00000056	139303	139681	-	16	C-4	1		52	NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-005	Campanella sinica	tig00000064	86410	87035	-	27	C-5	1			NA	DNA - no RNA match	7	0	0	0	0	0	0
+C-006	Campanella sinica	tig00000085	37412	37894	+	21	C-6	0	32		NA	DNA + assembled RNA	1	1	0	1	0	0	0
+C-007	Campanella sinica	tig00000157	26324	27125	-	34	C-7	0			NA	DNA + assembled RNA	14	14	0	14	0	1	1
+C-008	Campanella sinica	tig00000161	98478	99230	-	33	C-8	0	40		NA	DNA + assembled RNA	13	13	0	13	0	1	1
+C-009	Campanella sinica	tig00000161	99363	99631	-	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-010	Campanella sinica	tig00000168	825	1252	-	18	C-10	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-011	Campanella sinica	tig00000168	1846	2240	-	17	C-11	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-012	Campanella sinica	tig00000168	103181	103467	-	12	C-12	1	70		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-013	Campanella sinica	tig00000168	104080	104472	-	17	C-11	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-014	Campanella sinica	tig00000188	1223	3570	-	97	C-14	0			NA	DNA + assembled RNA	77	77	0	77	0	0	0
+C-015	Campanella sinica	tig00000192	66495	66859	-	16	C-15	0	39		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-016	Campanella sinica	tig00000212	1735	2253	+	22	C-16	1			NA	DNA + assembled RNA	2	2	0	2	0	0	0
+C-017	Campanella sinica	tig00000223	1616	1890	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-018	Campanella sinica	tig00000223	1961	3199	+	52	C-8	1			NA	DNA + assembled RNA	32	32	0	32	0	0	0
+C-019	Campanella sinica	tig00000223	3224	4045	+	35	C-8	0			NA	DNA + assembled RNA	15	15	0	15	0	0	0
+C-020	Campanella sinica	tig00000223	17435	17709	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-021	Campanella sinica	tig00000223	17781	20012	+	94	C-8	0			NA	DNA + assembled RNA	74	68	0	68	0	0	0
+C-022	Campanella sinica	tig00000223	118712	118985	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-023	Campanella sinica	tig00000223	119058	120122	+	44	C-8	0			NA	DNA + raw RNA	24	24	24	24	12	1	1
+C-024	Campanella sinica	tig00000251	29779	30107	+	14	C-24	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-025	Campanella sinica	tig00000263	88410	88713	+	11	C-25	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-026	Campanella sinica	tig00000285	28406	28640	+	10	C-26	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-027	Campanella sinica	tig00000286	29215	29622	+	18	C-27	0	44		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-028	Campanella sinica	tig00000286	98294	98715	-	18	C-10	0	35		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-029	Campanella sinica	tig00000286	99337	99730	-	17	C-11	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-030	Campanella sinica	tig00000333	48051	48620	-	25	C-30	0	3	44	NA	DNA + assembled RNA	5	5	0	5	0	0	0
+C-031	Campanella sinica	tig00000334	968	1352	-	16	C-31	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-032	Campanella sinica	tig00000357	61110	61343	+	10	C-32	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-033	Campanella sinica	tig00000375	91353	91792	+	19	C-33	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-034	Campanella sinica	tig00000380	22735	22970	+	10	C-34	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-035	Campanella sinica	tig00000405	11682	12191	-	21	C-35	0			NA	DNA + assembled RNA	1	1	0	1	0	0	0
+C-036	Campanella sinica	tig00000405	23276	23536	-	11	C-36	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-037	Campanella sinica	tig00000405	23741	23973	-	10	C-37	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-038	Campanella sinica	tig00000436	6173	6404	-	10	C-38	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-039	Campanella sinica	tig00000447	54632	56122	-	65	C-8	0	43		NA	DNA + raw RNA	45	45	45	45	80	0	0
+C-040	Campanella sinica	tig00000447	56256	56527	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-041	Campanella sinica	tig00000447	79420	79692	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-042	Campanella sinica	tig00000447	79759	81341	+	68	C-8	0	58		NA	DNA + assembled RNA	48	48	0	48	0	0	0
+C-043	Campanella sinica	tig00000447	86856	87125	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-044	Campanella sinica	tig00000447	87192	88273	+	46	C-8	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-045	Campanella sinica	tig00000461	103248	103569	-	14	C-45	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-046	Campanella sinica	tig00000482	81910	82853	+	39	C-46	1			NA	DNA + assembled RNA	19	6	0	6	0	0	0
+C-047	Campanella sinica	tig00000485	8174	9331	-	49	C-8	0			NA	DNA - no RNA match	29	0	0	0	0	0	0
+C-048	Campanella sinica	tig00000485	9468	9734	-	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-049	Campanella sinica	tig00000485	20389	21399	-	44	C-8	0			NA	DNA + raw RNA	24	24	24	24	25	2	2
+C-050	Campanella sinica	tig00000485	21470	21741	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-051	Campanella sinica	tig00000485	68317	68585	+	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-052	Campanella sinica	tig00000485	68723	69302	+	25	C-8	0			NA	DNA + raw RNA	5	5	5	5	890	32	30
+C-053	Campanella sinica	tig00000485	82217	82485	+	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-054	Campanella sinica	tig00000485	82623	83751	+	49	C-8	0			NA	DNA + raw RNA	29	29	29	29	1889	669	57
+C-055	Campanella sinica	tig00000485	101459	101951	-	21	C-8	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-056	Campanella sinica	tig00000485	102088	102356	-	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-057	Campanella sinica	tig00000510	87042	87557	-	22	C-57	0			NA	DNA + assembled RNA	2	2	0	2	0	0	0
+C-058	Campanella sinica	tig00000534	59631	59904	-	12	C-58	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-059	Campanella sinica	tig00000534	60181	60717	-	23	C-59	0			NA	DNA + assembled RNA	3	3	0	3	0	0	0
+C-060	Campanella sinica	tig00000534	60720	61450	-	31	C-60	1			NA	DNA + assembled RNA	11	11	0	11	0	1	1
+C-061	Campanella sinica	tig00000534	61947	62195	-	10	C-61	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-062	Campanella sinica	tig00000541	81899	82404	-	21	C-62	0			NA	DNA + assembled RNA	1	1	0	1	0	0	0
+C-063	Campanella sinica	tig00000543	4682	4948	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-064	Campanella sinica	tig00000543	5141	5390	+	11	C-64	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-065	Campanella sinica	tig00000543	5393	6522	+	49	C-65	0	30		NA	DNA + raw RNA	29	29	29	29	21	3	3
+C-066	Campanella sinica	tig00000561	1115	1738	+	27	C-66	0	47		NA	DNA + raw RNA	7	4	4	4	16	0	0
+C-067	Campanella sinica	tig00000561	14701	15222	+	22	C-67	1			NA	DNA - no RNA match	2	0	0	0	0	0	0
+C-068	Campanella sinica	tig00000561	41649	42066	+	18	C-68	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-069	Campanella sinica	tig00000569	59491	59859	-	16	C-69	1	42		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-070	Campanella sinica	tig00000596	24501	24870	+	15	C-70	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-071	Campanella sinica	tig00000615	35352	35607	+	10	C-71	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-072	Campanella sinica	tig00000617	23935	24311	-	15	C-72	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-073	Campanella sinica	tig00000640	10859	11191	-	14	C-73	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-074	Campanella sinica	tig00000653	71920	72334	-	17	C-74	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-075	Campanella sinica	tig00000678	44374	44719	-	15	C-75	0	80		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-076	Campanella sinica	tig00000678	61898	62411	-	22	C-76	1			NA	DNA + assembled RNA	2	2	0	2	0	0	0
+C-077	Campanella sinica	tig00000678	62418	62687	-	12	C-77	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-078	Campanella sinica	tig00000678	64464	64719	+	11	C-78	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-079	Campanella sinica	tig00000678	64725	64980	+	11	C-79	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-080	Campanella sinica	tig00000678	67079	67660	+	25	C-80	0	57	55	NA	DNA + assembled RNA	5	5	0	5	0	0	0
+C-081	Campanella sinica	tig00000698	18213	18647	+	16	C-81	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-082	Campanella sinica	tig00000698	20857	21383	+	20	C-82	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-083	Campanella sinica	tig00000721	15417	16324	-	37	C-83	0			NA	DNA + assembled RNA	17	7	0	7	0	0	0
+C-084	Campanella sinica	tig00000782	5969	6367	-	15	C-84	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-085	Campanella sinica	tig00000782	6399	6728	-	13	C-85	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-086	Campanella sinica	tig00000789	18014	18715	+	30	C-86	0	98		NA	DNA + assembled RNA	10	10	0	10	0	0	0
+C-087	Campanella sinica	tig00000811	1023	2242	-	51	C-14	0			NA	DNA + assembled RNA	31	31	0	31	0	0	0
+C-088	Campanella sinica	tig00000824	20403	20660	-	11	C-88	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-089	Campanella sinica	tig00000824	29366	29947	+	25	C-89	0			NA	DNA + assembled RNA	5	5	0	5	0	1	1
+C-090	Campanella sinica	tig00000863	1149	1714	-	23	C-90	0			NA	DNA + assembled RNA	3	3	0	3	0	0	0
+C-091	Campanella sinica	tig00000863	41676	42043	+	15	C-91	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-092	Campanella sinica	tig00000863	43266	43772	-	21	C-92	1			NA	DNA + assembled RNA	1	1	0	1	0	1	1
+C-093	Campanella sinica	tig00000863	45682	46174	+	21	C-93	1			NA	DNA + assembled RNA	1	1	0	1	0	0	0
+C-094	Campanella sinica	tig00000920	10389	10660	+	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-095	Campanella sinica	tig00000920	10735	11363	+	27	C-8	0			NA	DNA + assembled RNA	7	7	0	7	0	1	1
+C-096	Campanella sinica	tig00000920	11365	13205	+	80	C-8	0			NA	DNA + assembled RNA	60	60	0	60	0	0	0
+C-097	Campanella sinica	tig00000920	13206	14499	+	56	C-8	0			NA	DNA + raw RNA	36	36	18	36	2	0	0
+C-098	Campanella sinica	tig00000920	14523	15767	+	54	C-8	0			NA	DNA + raw RNA	34	34	31	34	4	0	0
+C-099	Campanella sinica	tig00000920	58875	59629	-	32	C-8	0			NA	DNA - no RNA match	12	0	0	0	0	0	0
+C-100	Campanella sinica	tig00000920	59701	59975	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-101	Campanella sinica	tig00000932	63202	63902	+	30	C-8	0			NA	DNA + raw RNA	10	10	10	10	29	14	14
+C-102	Campanella sinica	tig00000949	50321	50589	-	10	C-102	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-103	Campanella sinica	tig00000963	39244	39604	-	16	C-103	0	83		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-104	Campanella sinica	tig00000964	40075	40619	-	23	C-104	0			NA	DNA + assembled RNA	3	3	0	3	0	0	0
+C-105	Campanella sinica	tig00000975	36650	37115	-	20	C-8	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-106	Campanella sinica	tig00000975	37182	37452	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-107	Campanella sinica	tig00000977	1046	2631	+	64	C-107	0			NA	DNA + assembled RNA	44	16	0	16	0	0	0
+C-108	Campanella sinica	tig00001012	28657	29101	+	18	C-108	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-109	Campanella sinica	tig00001015	28945	29198	+	11	C-109	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-110	Campanella sinica	tig00001015	29373	29727	+	15	C-110	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-111	Campanella sinica	tig00001015	30135	30430	+	12	C-111	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-112	Campanella sinica	tig00001015	39522	39780	+	11	C-109	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-113	Campanella sinica	tig00001015	39953	40308	+	15	C-110	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-114	Campanella sinica	tig00001015	40737	41031	+	12	C-111	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-115	Campanella sinica	tig00001019	23541	23989	-	19	C-115	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-116	Campanella sinica	tig00001037	48043	48297	+	11	C-116	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-117	Campanella sinica	tig00001037	48416	48818	+	17	C-117	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-118	Campanella sinica	tig00001037	49385	49790	+	18	C-118	0	28		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-119	Campanella sinica	tig00001051	29991	30357	-	15	C-119	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-120	Campanella sinica	tig00001068	903	3055	-	87	C-120	1			NA	DNA + raw RNA	67	67	64	67	24	0	0
+C-121	Campanella sinica	tig00001068	3073	4072	-	41	C-121	0			NA	DNA + raw RNA	21	21	21	21	31	6	6
+C-122	Campanella sinica	tig00001068	32597	32853	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-123	Campanella sinica	tig00001068	32856	33713	+	37	C-123	0			NA	DNA - below RNA threshold	17	0	0	0	0	0	0
+C-124	Campanella sinica	tig00001078	40256	40557	-	13	C-124	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-125	Campanella sinica	tig00001099	16113	17040	-	40	C-8	0			NA	DNA + assembled RNA	20	20	0	20	0	0	0
+C-126	Campanella sinica	tig00001099	17063	18139	-	47	C-8	0			NA	DNA + assembled RNA	27	27	0	27	0	0	0
+C-127	Campanella sinica	tig00001099	18162	19111	-	41	C-8	0			NA	DNA + assembled RNA	21	21	0	21	0	0	0
+C-128	Campanella sinica	tig00001099	19187	19456	-	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-129	Campanella sinica	tig00001154	36375	36889	-	22	C-8	1			NA	DNA - below RNA threshold	2	0	0	0	0	1	1
+C-130	Campanella sinica	tig00001154	36897	37404	-	22	C-8	0			NA	DNA - below RNA threshold	2	0	0	0	0	1	1
+C-131	Campanella sinica	tig00001154	37412	37964	-	24	C-8	0			NA	DNA - no RNA match	4	0	0	0	0	0	0
+C-132	Campanella sinica	tig00001154	38031	38304	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-133	Campanella sinica	tig00001157	585	860	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-134	Campanella sinica	tig00001157	927	1449	+	22	C-8	0			NA	DNA + assembled RNA	2	2	0	2	0	0	0
+C-135	Campanella sinica	tig00001157	7398	8212	-	35	C-8	0			NA	DNA + assembled RNA	15	15	0	15	0	1	1
+C-136	Campanella sinica	tig00001157	8237	8656	-	18	C-8	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-137	Campanella sinica	tig00001157	8749	9000	-	10	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-138	Campanella sinica	tig00001265	154	792	-	27	C-8	1			NA	DNA + raw RNA	7	7	2	7	2	2	2
+C-139	Campanella sinica	tig00001265	797	1796	-	42	C-139	0			NA	DNA + raw RNA	22	22	22	22	14	3	3
+C-140	Campanella sinica	tig00001265	1897	2994	-	46	C-8	0			NA	DNA + raw RNA	26	26	26	26	35	6	6
+C-141	Campanella sinica	tig00001265	3072	3339	-	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-142	Campanella sinica	tig00001265	13532	13915	-	16	C-8	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-143	Campanella sinica	tig00001265	13987	14260	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-144	Campanella sinica	tig00001265	45068	45345	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-145	Campanella sinica	tig00001265	45417	45783	+	16	C-8	0	82		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-146	Campanella sinica	tig00001265	51887	52163	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-147	Campanella sinica	tig00001265	52235	52747	+	22	C-8	0	81		NA	DNA - no RNA match	2	0	0	0	0	0	0
+C-148	Campanella sinica	tig00001312	6771	7175	+	15	C-148	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-149	Campanella sinica	tig00001313	9	1494	-	64	C-8	1			NA	DNA + assembled RNA	44	44	0	44	0	0	0
+C-150	Campanella sinica	tig00001313	1565	1837	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-151	Campanella sinica	tig00001326	30914	32044	-	48	C-8	0			NA	DNA + raw RNA	28	28	8	28	8	0	0
+C-152	Campanella sinica	tig00001326	32120	32388	-	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-153	Campanella sinica	tig00001360	5043	5676	+	26	C-153	1			NA	DNA - no RNA match	6	0	0	0	0	0	0
+C-154	Campanella sinica	tig00001360	10158	12134	-	80	C-154	0			NA	DNA + assembled RNA	60	40	0	40	0	0	0
+C-155	Campanella sinica	tig00001360	23723	24838	-	46	C-155	1			NA	DNA + raw RNA	26	26	26	6	70	1	1
+C-156	Campanella sinica	tig00001360	38572	39490	-	38	C-156	1			NA	DNA - no RNA match	18	0	0	0	0	0	0
+C-157	Campanella sinica	tig00001360	39632	40510	-	37	C-157	1			NA	DNA - no RNA match	17	0	0	0	0	0	0
+C-158	Campanella sinica	tig00001360	40544	41014	-	20	C-158	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-159	Campanella sinica	tig00001383	2725	2992	+	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-160	Campanella sinica	tig00001383	3085	4305	+	51	C-8	1			NA	DNA + raw RNA	31	31	29	31	6	2	2
+C-161	Campanella sinica	tig00001383	4313	5893	+	68	C-8	0			NA	DNA + raw RNA	48	48	13	48	2	0	0
+C-162	Campanella sinica	tig00001383	10871	12104	-	53	C-8	1			NA	DNA + assembled RNA	33	33	0	33	0	1	1
+C-163	Campanella sinica	tig00001383	12318	12585	-	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-164	Campanella sinica	tig00001383	26341	26614	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-165	Campanella sinica	tig00001383	26748	28245	+	65	C-8	0			NA	DNA + raw RNA	45	45	45	45	121	0	0
+C-166	Campanella sinica	tig00001383	37235	38316	-	46	C-8	0	75		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-167	Campanella sinica	tig00001383	38383	38652	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-168	Campanella sinica	tig00001390	25753	26007	+	11	C-109	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-169	Campanella sinica	tig00001390	26181	26512	+	14	C-169	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-170	Campanella sinica	tig00001393	15142	15410	+	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-171	Campanella sinica	tig00001393	15547	16260	+	31	C-8	0			NA	DNA + raw RNA	11	11	11	11	45	10	10
+C-172	Campanella sinica	tig00001393	31327	32083	-	33	C-8	0			NA	DNA + raw RNA	13	13	13	13	16	5	4
+C-173	Campanella sinica	tig00001393	32216	32485	-	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-174	Campanella sinica	tig00001512	8069	8338	+	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-175	Campanella sinica	tig00001512	8410	10534	+	92	C-8	0			NA	DNA - below RNA threshold	72	0	0	0	0	0	0
+C-176	Campanella sinica	tig00001533	5566	5840	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-177	Campanella sinica	tig00001533	5911	7321	+	60	C-8	1			NA	DNA - no RNA match	40	0	0	0	0	0	0
+C-178	Campanella sinica	tig00001580	1426	1804	-	16	C-178	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-179	Campanella sinica	tig00001580	4540	4769	+	10	C-179	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-180	Campanella sinica	tig00001580	4988	5242	+	11	C-180	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-181	Campanella sinica	tig00001597	33311	34253	+	39	C-14	0			NA	DNA + raw RNA	19	1	1	0	2	0	0
+C-182	Campanella sinica	tig00001598	21717	22800	-	46	C-8	0			NA	DNA + raw RNA	26	26	8	26	3	0	0
+C-183	Campanella sinica	tig00001598	23108	23380	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-184	Campanella sinica	tig00001601	19538	19812	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-185	Campanella sinica	tig00001601	19879	20760	+	38	C-8	0	95		NA	DNA + assembled RNA	18	18	0	18	0	0	0
+C-186	Campanella sinica	tig00001618	950	1531	-	25	C-186	0			NA	DNA - no RNA match	5	0	0	0	0	0	0
+C-187	Campanella sinica	tig00001618	1599	1860	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-188	Campanella sinica	tig00001623	17264	17505	-	10	C-188	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-189	Campanella sinica	tig00001679	14451	14961	-	22	C-8	0			NA	DNA + assembled RNA	2	2	0	2	0	0	0
+C-190	Campanella sinica	tig00001679	14964	17895	-	127	C-8	0	54		NA	DNA + assembled RNA	63	63	0	63	0	0	0
+C-191	Campanella sinica	tig00001679	17962	18234	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-192	Campanella sinica	tig00001679	22636	24528	-	82	C-8	0	2	66	NA	DNA + assembled RNA	54	54	0	54	0	0	0
+C-193	Campanella sinica	tig00001679	24689	25125	-	19	C-193	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-194	Campanella sinica	tig00001679	25237	26353	-	48	C-8	1	12		NA	DNA + assembled RNA	20	20	0	20	0	0	0
+C-195	Campanella sinica	tig00001679	26378	26930	-	24	C-8	1			NA	DNA + assembled RNA	4	4	0	4	0	0	0
+C-196	Campanella sinica	tig00001679	26997	27267	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-197	Campanella sinica	tig00001701	6744	10248	-	152	C-8	0	85		NA	DNA + assembled RNA	88	88	0	88	0	0	0
+C-198	Campanella sinica	tig00001701	10320	10589	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-199	Campanella sinica	tig00001744	18558	18879	-	13	C-199	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-200	Campanella sinica	tig00001788	1664	2200	-	22	C-200	0			NA	DNA + assembled RNA	2	2	0	2	0	0	0
+C-201	Campanella sinica	tig00001788	8480	8782	+	12	C-201	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-202	Campanella sinica	tig00001788	8894	9427	+	22	C-202	1			NA	DNA + assembled RNA	2	2	0	2	0	0	0
+C-203	Campanella sinica	tig00001788	9452	10866	+	58	C-203	0			NA	DNA + assembled RNA	38	38	0	38	0	0	0
+C-204	Campanella sinica	tig00001788	10882	11348	+	19	C-204	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-205	Campanella sinica	tig00001799	1002	1516	-	22	C-8	1			NA	DNA - no RNA match	2	0	0	0	0	0	0
+C-206	Campanella sinica	tig00001799	1586	1857	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-207	Campanella sinica	tig00001825	15270	15665	-	17	C-207	0	78		NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-208	Campanella sinica	tig00001908	10140	10414	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-209	Campanella sinica	tig00001908	10564	11661	+	47	C-8	0			NA	DNA + raw RNA	27	27	27	0	13	3	3
+C-210	Campanella sinica	tig00001941	2261	2785	-	22	C-8	0			NA	DNA - no RNA match	2	0	0	0	0	0	0
+C-211	Campanella sinica	tig00001941	2852	3125	-	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-212	Campanella sinica	tig00001941	5052	5325	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-213	Campanella sinica	tig00001941	5392	5865	+	20	C-8	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-214	Campanella sinica	tig00001994	14120	14661	+	22	C-214	0			NA	DNA + assembled RNA	2	2	0	2	0	0	0
+C-215	Campanella sinica	tig00002106	4872	5283	+	17	C-215	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-216	Campanella sinica	tig00002106	13558	16891	+	135	C-216	0			NA	DNA + assembled RNA	106	81	0	81	0	0	0
+C-217	Campanella sinica	tig00002124	1241	1508	+	11	C-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-218	Campanella sinica	tig00002124	1645	2271	+	27	C-8	0			NA	DNA + raw RNA	7	7	5	7	46	3	2
+C-219	Campanella sinica	tig00002124	18625	18896	+	11	C-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-220	Campanella sinica	tig00002124	19029	19521	+	21	C-8	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+C-221	Campanella sinica	tig00002152	22021	22339	+	13	C-14	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+U-000	Campanella umbellaria	SRR23937117_10145	351	585	-	10	U-0	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-001	Campanella umbellaria	SRR23937117_101782	0	275	+	11	U-1	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-002	Campanella umbellaria	SRR23937117_101815	385	852	-	19	U-2	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-003	Campanella umbellaria	SRR23937117_102332	41	293	+	10	U-3	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-004	Campanella umbellaria	SRR23937117_103430	662	1088	+	18	U-4	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-005	Campanella umbellaria	SRR23937117_10427	1330	1587	+	11	U-5	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-006	Campanella umbellaria	SRR23937117_10428	286	629	-	14	U-6	1			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-007	Campanella umbellaria	SRR23937117_10429	2	299	+	12	U-7	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-008	Campanella umbellaria	SRR23937117_10430	18	715	-	28	U-8	0			0	DNA - no RNA match	8	0	0	0	0	0	0
+U-009	Campanella umbellaria	SRR23937117_10433	20	365	-	14	U-9	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-010	Campanella umbellaria	SRR23937117_10435	13	438	+	17	U-10	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-011	Campanella umbellaria	SRR23937117_10436	0	241	-	10	U-11	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-012	Campanella umbellaria	SRR23937117_10437	19	664	-	26	U-12	1			0	DNA - no RNA match	6	0	0	0	0	0	0
+U-013	Campanella umbellaria	SRR23937117_10440	1234	1594	+	15	U-5	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-014	Campanella umbellaria	SRR23937117_10440	1749	2115	+	15	U-14	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-015	Campanella umbellaria	SRR23937117_10444	7	862	-	34	U-15	0			2	DNA - no RNA match	14	0	0	0	0	0	0
+U-016	Campanella umbellaria	SRR23937117_10462	101	417	-	13	U-16	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-017	Campanella umbellaria	SRR23937117_104719	16	266	+	10	U-17	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-018	Campanella umbellaria	SRR23937117_10531	1774	2218	+	18	U-18	1			14	DNA - no eligible join	0	0	0	0	0	0	0
+U-019	Campanella umbellaria	SRR23937117_105740	0	358	+	15	U-19	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-020	Campanella umbellaria	SRR23937117_105859	525	922	-	16	U-20	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-021	Campanella umbellaria	SRR23937117_106140	1	347	+	14	U-21	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-022	Campanella umbellaria	SRR23937117_106141	214	662	+	19	U-22	0			7	DNA - no eligible join	0	0	0	0	0	0	0
+U-023	Campanella umbellaria	SRR23937117_106561	20	290	-	11	U-23	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-024	Campanella umbellaria	SRR23937117_106857	0	298	+	12	U-24	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-025	Campanella umbellaria	SRR23937117_107326	17	261	-	10	U-25	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-026	Campanella umbellaria	SRR23937117_108506	2	269	+	11	U-16	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-027	Campanella umbellaria	SRR23937117_10864	3246	3470	+	10	U-27	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-028	Campanella umbellaria	SRR23937117_10864	3984	5168	+	51	U-28	0			4	DNA - no RNA match	31	0	0	0	0	0	0
+U-029	Campanella umbellaria	SRR23937117_108660	11	439	+	17	U-29	0			4	DNA - no eligible join	0	0	0	0	0	0	0
+U-030	Campanella umbellaria	SRR23937117_109987	3	1127	+	46	U-30	0			0	DNA - no RNA match	26	0	0	0	0	0	0
+U-031	Campanella umbellaria	SRR23937117_110411	255	506	-	10	U-31	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-032	Campanella umbellaria	SRR23937117_11044	378	1026	+	26	U-32	0			0	DNA - no RNA match	6	0	0	0	0	0	0
+U-033	Campanella umbellaria	SRR23937117_110659	22	341	-	13	U-33	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-034	Campanella umbellaria	SRR23937117_1122	27	321	+	12	U-34	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-035	Campanella umbellaria	SRR23937117_113827	14	290	-	11	U-23	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-036	Campanella umbellaria	SRR23937117_115161	18	304	+	12	U-36	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-037	Campanella umbellaria	SRR23937117_115398	226	631	+	17	U-37	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-038	Campanella umbellaria	SRR23937117_115521	328	588	+	11	U-38	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-039	Campanella umbellaria	SRR23937117_116093	14	247	-	10	U-39	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-040	Campanella umbellaria	SRR23937117_117086	14	299	+	12	U-40	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-041	Campanella umbellaria	SRR23937117_117086	325	872	+	22	U-41	0			0	DNA - no RNA match	2	0	0	0	0	0	0
+U-042	Campanella umbellaria	SRR23937117_117201	27	290	-	11	U-42	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-043	Campanella umbellaria	SRR23937117_117647	3	383	+	15	U-43	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-044	Campanella umbellaria	SRR23937117_11769	829	1145	-	13	U-44	1			3	DNA - no eligible join	0	0	0	0	0	0	0
+U-045	Campanella umbellaria	SRR23937117_118463	13	330	-	13	U-45	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-046	Campanella umbellaria	SRR23937117_119017	22	319	+	12	U-46	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-047	Campanella umbellaria	SRR23937117_119247	14	303	-	12	U-47	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-048	Campanella umbellaria	SRR23937117_119248	11	306	+	12	U-48	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-049	Campanella umbellaria	SRR23937117_11964	4	333	+	13	U-49	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-050	Campanella umbellaria	SRR23937117_120278	5	285	-	11	U-50	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-051	Campanella umbellaria	SRR23937117_124450	6	570	-	23	U-51	1			0	DNA - no RNA match	3	0	0	0	0	0	0
+U-052	Campanella umbellaria	SRR23937117_124545	20	279	-	11	U-52	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-053	Campanella umbellaria	SRR23937117_12466	954	1491	-	23	U-53	1			18	DNA - no RNA match	3	0	0	0	0	0	0
+U-054	Campanella umbellaria	SRR23937117_12477	1347	2375	+	41	U-54	0			0	DNA - no RNA match	21	0	0	0	0	0	0
+U-055	Campanella umbellaria	SRR23937117_12494	58	761	-	30	U-55	0			0	DNA - no RNA match	10	0	0	0	0	0	0
+U-056	Campanella umbellaria	SRR23937117_125030	8	335	-	13	U-56	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-057	Campanella umbellaria	SRR23937117_125263	15	268	-	10	U-57	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-058	Campanella umbellaria	SRR23937117_125624	76	366	-	12	U-58	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-059	Campanella umbellaria	SRR23937117_12564	214	509	+	12	U-59	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-060	Campanella umbellaria	SRR23937117_12567	18	536	+	21	U-60	0			0	DNA - no RNA match	1	0	0	0	0	0	0
+U-061	Campanella umbellaria	SRR23937117_12567	679	1218	+	22	U-61	0			2	DNA - no RNA match	2	0	0	0	0	0	0
+U-062	Campanella umbellaria	SRR23937117_12603	1247	2248	-	41	U-62	0			4	DNA - no RNA match	21	0	0	0	0	0	0
+U-063	Campanella umbellaria	SRR23937117_1265	10	252	-	10	U-63	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-064	Campanella umbellaria	SRR23937117_12667	28	969	+	39	U-64	1			1	DNA - no RNA match	19	0	0	0	0	0	0
+U-065	Campanella umbellaria	SRR23937117_12667	996	1321	+	13	U-65	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-066	Campanella umbellaria	SRR23937117_126734	533	976	+	18	U-66	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-067	Campanella umbellaria	SRR23937117_12679	18	337	-	13	U-67	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-068	Campanella umbellaria	SRR23937117_12682	823	1307	+	18	U-68	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-069	Campanella umbellaria	SRR23937117_12682	1312	1622	+	12	U-69	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-070	Campanella umbellaria	SRR23937117_12682	1630	1947	+	12	U-70	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-071	Campanella umbellaria	SRR23937117_12809	1312	2150	-	34	U-71	0			0	DNA - no RNA match	14	0	0	0	0	0	0
+U-072	Campanella umbellaria	SRR23937117_128273	140	472	-	13	U-72	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-073	Campanella umbellaria	SRR23937117_128515	12	506	-	20	U-73	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-074	Campanella umbellaria	SRR23937117_129207	9	281	-	11	U-74	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-075	Campanella umbellaria	SRR23937117_129235	3	298	+	12	U-75	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-076	Campanella umbellaria	SRR23937117_129441	11	334	+	13	U-76	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-077	Campanella umbellaria	SRR23937117_129813	6	257	-	11	U-77	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-078	Campanella umbellaria	SRR23937117_130776	4	620	-	25	U-78	0			0	DNA - no RNA match	5	0	0	0	0	0	0
+U-079	Campanella umbellaria	SRR23937117_130977	11	288	+	11	U-79	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-080	Campanella umbellaria	SRR23937117_130977	312	723	+	17	U-80	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-081	Campanella umbellaria	SRR23937117_1315	135	739	+	25	U-81	1			0	DNA - no RNA match	5	0	0	0	0	0	0
+U-082	Campanella umbellaria	SRR23937117_131539	19	347	+	13	U-82	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-083	Campanella umbellaria	SRR23937117_13267	1892	2304	-	17	U-83	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-084	Campanella umbellaria	SRR23937117_133025	22	497	-	19	U-84	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-085	Campanella umbellaria	SRR23937117_133863	79	450	-	15	U-85	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-086	Campanella umbellaria	SRR23937117_133941	228	490	+	11	U-86	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-087	Campanella umbellaria	SRR23937117_135069	1	272	-	11	U-87	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-088	Campanella umbellaria	SRR23937117_135403	13	486	-	19	U-88	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-089	Campanella umbellaria	SRR23937117_135408	0	500	+	20	U-89	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-090	Campanella umbellaria	SRR23937117_135417	7	299	+	12	U-90	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-091	Campanella umbellaria	SRR23937117_136418	9	260	+	10	U-91	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-092	Campanella umbellaria	SRR23937117_13670	325	1109	-	32	U-92	0			0	DNA - no RNA match	12	0	0	0	0	0	0
+U-093	Campanella umbellaria	SRR23937117_136800	56	305	-	10	U-93	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-094	Campanella umbellaria	SRR23937117_137256	348	619	-	11	U-94	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-095	Campanella umbellaria	SRR23937117_139089	124	502	+	15	U-95	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-096	Campanella umbellaria	SRR23937117_139303	3	548	+	22	U-96	1			0	DNA - no RNA match	2	0	0	0	0	0	0
+U-097	Campanella umbellaria	SRR23937117_139862	1	243	+	10	U-97	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-098	Campanella umbellaria	SRR23937117_141352	0	897	+	36	U-98	0			0	DNA - no RNA match	16	0	0	0	0	0	0
+U-099	Campanella umbellaria	SRR23937117_14236	74	963	-	35	U-99	0			1	DNA - no RNA match	15	0	0	0	0	0	0
+U-100	Campanella umbellaria	SRR23937117_142893	25	400	+	16	U-100	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-101	Campanella umbellaria	SRR23937117_143238	226	511	-	12	U-101	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-102	Campanella umbellaria	SRR23937117_143281	7	257	+	10	U-102	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-103	Campanella umbellaria	SRR23937117_143299	23	270	+	10	U-103	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-104	Campanella umbellaria	SRR23937117_14343	749	1506	-	31	U-104	0			0	DNA - no RNA match	11	0	0	0	0	0	0
+U-105	Campanella umbellaria	SRR23937117_14345	16	263	-	10	U-105	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-106	Campanella umbellaria	SRR23937117_143456	9	278	-	11	U-106	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-107	Campanella umbellaria	SRR23937117_14346	7	352	-	14	U-107	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-108	Campanella umbellaria	SRR23937117_14356	0	347	-	14	U-108	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-109	Campanella umbellaria	SRR23937117_144580	415	814	-	16	U-109	0			7	DNA - no eligible join	0	0	0	0	0	0	0
+U-110	Campanella umbellaria	SRR23937117_144751	3	307	+	12	U-24	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-111	Campanella umbellaria	SRR23937117_14486	1653	1946	+	12	U-111	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-112	Campanella umbellaria	SRR23937117_14486	1974	2283	+	13	U-112	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-113	Campanella umbellaria	SRR23937117_14486	5588	6225	-	26	U-113	1			0	DNA - no RNA match	6	0	0	0	0	0	0
+U-114	Campanella umbellaria	SRR23937117_14486	6325	6922	-	24	U-114	0			2	DNA - no RNA match	4	0	0	0	0	0	0
+U-115	Campanella umbellaria	SRR23937117_14486	6973	7347	-	15	U-115	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-116	Campanella umbellaria	SRR23937117_14486	7374	8312	-	38	U-116	0			0	DNA - no RNA match	18	0	0	0	0	0	0
+U-117	Campanella umbellaria	SRR23937117_14486	8340	8611	-	11	U-117	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-118	Campanella umbellaria	SRR23937117_146221	7	257	+	10	U-118	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-119	Campanella umbellaria	SRR23937117_14635	789	1433	+	27	U-119	1			2	DNA - no RNA match	7	0	0	0	0	0	0
+U-120	Campanella umbellaria	SRR23937117_146370	15	1320	-	52	U-120	0			0	DNA - no RNA match	32	0	0	0	0	0	0
+U-121	Campanella umbellaria	SRR23937117_146744	5	282	-	11	U-121	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-122	Campanella umbellaria	SRR23937117_146744	285	644	-	15	U-122	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-123	Campanella umbellaria	SRR23937117_147034	10	357	+	14	U-123	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-124	Campanella umbellaria	SRR23937117_1474	1579	1899	+	14	U-77	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-125	Campanella umbellaria	SRR23937117_1474	2015	2496	+	19	U-125	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-126	Campanella umbellaria	SRR23937117_147407	124	436	-	13	U-126	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-127	Campanella umbellaria	SRR23937117_148057	8	655	-	26	U-127	0			0	DNA - no RNA match	6	0	0	0	0	0	0
+U-128	Campanella umbellaria	SRR23937117_148613	20	320	-	12	U-128	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-129	Campanella umbellaria	SRR23937117_14902	13	273	-	11	U-129	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-130	Campanella umbellaria	SRR23937117_15066	743	1319	-	25	U-130	0	65		15	DNA - no RNA match	5	0	0	0	0	0	0
+U-131	Campanella umbellaria	SRR23937117_150843	374	776	+	16	U-120	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-132	Campanella umbellaria	SRR23937117_151789	27	458	-	18	U-42	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-133	Campanella umbellaria	SRR23937117_15249	94	432	-	14	U-133	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-134	Campanella umbellaria	SRR23937117_1531	350	723	-	15	U-134	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-135	Campanella umbellaria	SRR23937117_1531	904	1843	-	38	U-135	1			0	DNA - no RNA match	18	0	0	0	0	0	0
+U-136	Campanella umbellaria	SRR23937117_153176	14	415	+	16	U-136	0			6	DNA - no eligible join	0	0	0	0	0	0	0
+U-137	Campanella umbellaria	SRR23937117_15345	18	276	-	10	U-137	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-138	Campanella umbellaria	SRR23937117_15345	484	952	-	19	U-138	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-139	Campanella umbellaria	SRR23937117_153883	1	242	-	10	U-139	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-140	Campanella umbellaria	SRR23937117_154113	11	355	+	14	U-140	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-141	Campanella umbellaria	SRR23937117_1547	2	392	+	17	U-141	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-142	Campanella umbellaria	SRR23937117_155849	115	415	-	12	U-142	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-143	Campanella umbellaria	SRR23937117_158507	22	267	-	10	U-143	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-144	Campanella umbellaria	SRR23937117_160051	86	343	-	11	U-144	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-145	Campanella umbellaria	SRR23937117_160272	379	646	+	11	U-145	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-146	Campanella umbellaria	SRR23937117_161009	19	398	-	15	U-43	1			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-147	Campanella umbellaria	SRR23937117_161764	124	559	+	18	U-147	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-148	Campanella umbellaria	SRR23937117_162369	16	266	-	10	U-148	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-149	Campanella umbellaria	SRR23937117_162501	268	945	+	27	U-149	0			0	DNA - no RNA match	7	0	0	0	0	0	0
+U-150	Campanella umbellaria	SRR23937117_163354	52	326	-	11	U-150	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-151	Campanella umbellaria	SRR23937117_16367	720	994	+	11	U-151	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-152	Campanella umbellaria	SRR23937117_164190	273	725	+	18	U-152	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-153	Campanella umbellaria	SRR23937117_164781	134	437	-	13	U-153	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-154	Campanella umbellaria	SRR23937117_165666	16	327	-	13	U-74	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-155	Campanella umbellaria	SRR23937117_166460	16	334	+	13	U-155	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-156	Campanella umbellaria	SRR23937117_166996	8	405	+	16	U-156	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-157	Campanella umbellaria	SRR23937117_167297	3	272	+	11	U-16	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-158	Campanella umbellaria	SRR23937117_16752	12828	13438	+	23	U-158	0			3	DNA - no RNA match	3	0	0	0	0	0	0
+U-159	Campanella umbellaria	SRR23937117_168654	12	393	+	16	U-159	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-160	Campanella umbellaria	SRR23937117_170169	282	630	+	14	U-160	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-161	Campanella umbellaria	SRR23937117_170631	249	496	-	10	U-161	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-162	Campanella umbellaria	SRR23937117_170643	74	342	-	11	U-162	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-163	Campanella umbellaria	SRR23937117_171590	2	376	-	15	U-163	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-164	Campanella umbellaria	SRR23937117_172201	242	692	-	18	U-164	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-165	Campanella umbellaria	SRR23937117_172756	34	336	+	12	U-165	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-166	Campanella umbellaria	SRR23937117_17300	3067	3313	+	10	U-166	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-167	Campanella umbellaria	SRR23937117_173356	24	315	+	12	U-167	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-168	Campanella umbellaria	SRR23937117_177922	168	506	+	14	U-168	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-169	Campanella umbellaria	SRR23937117_179085	492	823	-	13	U-169	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-170	Campanella umbellaria	SRR23937117_180044	94	366	+	11	U-170	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-171	Campanella umbellaria	SRR23937117_181015	3	304	+	12	U-171	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-172	Campanella umbellaria	SRR23937117_182561	20	262	+	10	U-123	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-173	Campanella umbellaria	SRR23937117_188471	5	278	-	11	U-173	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-174	Campanella umbellaria	SRR23937117_189639	23	361	+	14	U-174	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-175	Campanella umbellaria	SRR23937117_192587	0	289	-	12	U-175	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-176	Campanella umbellaria	SRR23937117_19277	20	296	-	11	U-176	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-177	Campanella umbellaria	SRR23937117_19291	16	477	+	18	U-177	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-178	Campanella umbellaria	SRR23937117_19363	2353	2893	-	22	U-178	0			0	DNA - no RNA match	2	0	0	0	0	0	0
+U-179	Campanella umbellaria	SRR23937117_19363	2919	3225	-	12	U-179	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-180	Campanella umbellaria	SRR23937117_19379	585	1049	-	20	U-180	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-181	Campanella umbellaria	SRR23937117_194907	58	306	-	10	U-181	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-182	Campanella umbellaria	SRR23937117_195069	229	481	-	10	U-182	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-183	Campanella umbellaria	SRR23937117_195083	12	437	+	17	U-183	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-184	Campanella umbellaria	SRR23937117_197118	23	361	-	14	U-184	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-185	Campanella umbellaria	SRR23937117_200226	19	307	-	12	U-185	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-186	Campanella umbellaria	SRR23937117_200530	3	325	+	13	U-24	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-187	Campanella umbellaria	SRR23937117_2024	7	418	+	17	U-187	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-188	Campanella umbellaria	SRR23937117_202413	22	372	+	14	U-188	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-189	Campanella umbellaria	SRR23937117_203942	91	363	+	11	U-30	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-190	Campanella umbellaria	SRR23937117_20738	9	346	+	13	U-190	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-191	Campanella umbellaria	SRR23937117_20744	12	257	+	10	U-191	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-192	Campanella umbellaria	SRR23937117_20746	275	542	-	11	U-192	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-193	Campanella umbellaria	SRR23937117_207797	18	264	+	10	U-193	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-194	Campanella umbellaria	SRR23937117_20780	167	481	+	13	U-194	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-195	Campanella umbellaria	SRR23937117_20780	505	998	+	20	U-195	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-196	Campanella umbellaria	SRR23937117_20780	1023	1265	+	10	U-196	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-197	Campanella umbellaria	SRR23937117_20795	455	843	-	16	U-197	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-198	Campanella umbellaria	SRR23937117_20837	1324	1761	+	18	U-198	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-199	Campanella umbellaria	SRR23937117_20837	1764	2292	+	21	U-199	1			1	DNA - no RNA match	1	0	0	0	0	0	0
+U-200	Campanella umbellaria	SRR23937117_20837	2316	3119	+	33	U-200	1			3	DNA - no RNA match	13	0	0	0	0	0	0
+U-201	Campanella umbellaria	SRR23937117_208969	15	254	-	10	U-201	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-202	Campanella umbellaria	SRR23937117_20923	46	290	+	10	U-202	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-203	Campanella umbellaria	SRR23937117_210239	310	698	+	16	U-203	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-204	Campanella umbellaria	SRR23937117_21270	1041	1977	-	38	U-204	0			0	DNA - no RNA match	18	0	0	0	0	0	0
+U-205	Campanella umbellaria	SRR23937117_21298	3354	3880	-	22	U-205	0			0	DNA - no RNA match	2	0	0	0	0	0	0
+U-206	Campanella umbellaria	SRR23937117_213500	3	337	+	13	U-206	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-207	Campanella umbellaria	SRR23937117_21622	21	278	+	11	U-207	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-208	Campanella umbellaria	SRR23937117_21670	1053	1392	-	14	U-208	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-209	Campanella umbellaria	SRR23937117_21706	0	638	-	26	U-209	0			0	DNA - no RNA match	6	0	0	0	0	0	0
+U-210	Campanella umbellaria	SRR23937117_217656	12	261	-	10	U-210	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-211	Campanella umbellaria	SRR23937117_219793	19	260	+	10	U-211	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-212	Campanella umbellaria	SRR23937117_22026	97	484	+	16	U-212	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-213	Campanella umbellaria	SRR23937117_22029	200	1248	-	42	U-213	0			1	DNA - no RNA match	22	0	0	0	0	0	0
+U-214	Campanella umbellaria	SRR23937117_22033	1	695	-	28	U-214	0			0	DNA - no RNA match	8	0	0	0	0	0	0
+U-215	Campanella umbellaria	SRR23937117_221085	20	265	+	10	U-215	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-216	Campanella umbellaria	SRR23937117_221399	20	295	-	11	U-216	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-217	Campanella umbellaria	SRR23937117_22342	1	318	+	13	U-217	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-218	Campanella umbellaria	SRR23937117_223761	18	287	+	11	U-218	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-219	Campanella umbellaria	SRR23937117_2241	2526	3009	+	21	U-219	0	48		0	DNA - no RNA match	1	0	0	0	0	0	0
+U-220	Campanella umbellaria	SRR23937117_22492	9	271	+	11	U-220	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-221	Campanella umbellaria	SRR23937117_22500	398	715	-	13	U-221	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-222	Campanella umbellaria	SRR23937117_225975	8	259	+	10	U-222	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-223	Campanella umbellaria	SRR23937117_226118	24	286	+	11	U-223	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-224	Campanella umbellaria	SRR23937117_227281	20	292	-	11	U-224	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-225	Campanella umbellaria	SRR23937117_23043	1076	1638	-	23	U-225	1			0	DNA - no RNA match	3	0	0	0	0	0	0
+U-226	Campanella umbellaria	SRR23937117_23169	4581	4814	+	10	U-226	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-227	Campanella umbellaria	SRR23937117_232000	9	253	+	10	U-227	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-228	Campanella umbellaria	SRR23937117_2322	3424	3709	+	12	U-228	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-229	Campanella umbellaria	SRR23937117_2322	3726	4091	+	16	U-229	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-230	Campanella umbellaria	SRR23937117_23228	1	582	+	24	U-230	0			0	DNA - no RNA match	4	0	0	0	0	0	0
+U-231	Campanella umbellaria	SRR23937117_23282	2509	2910	+	15	U-231	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-232	Campanella umbellaria	SRR23937117_233487	16	264	-	10	U-105	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-233	Campanella umbellaria	SRR23937117_234092	6	379	+	15	U-233	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-234	Campanella umbellaria	SRR23937117_234922	22	322	+	12	U-128	1			3	DNA - no eligible join	0	0	0	0	0	0	0
+U-235	Campanella umbellaria	SRR23937117_236172	155	416	-	11	U-235	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-236	Campanella umbellaria	SRR23937117_236984	129	365	-	10	U-236	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-237	Campanella umbellaria	SRR23937117_2371	1233	1513	-	12	U-237	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-238	Campanella umbellaria	SRR23937117_2371	1565	1941	-	15	U-238	0			4	DNA - no eligible join	0	0	0	0	0	0	0
+U-239	Campanella umbellaria	SRR23937117_2371	1971	2262	-	12	U-239	1			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-240	Campanella umbellaria	SRR23937117_239322	10	326	+	13	U-240	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-241	Campanella umbellaria	SRR23937117_240608	20	373	-	15	U-241	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-242	Campanella umbellaria	SRR23937117_24091	9	576	-	23	U-242	0			0	DNA - no RNA match	3	0	0	0	0	0	0
+U-243	Campanella umbellaria	SRR23937117_24091	601	976	-	15	U-243	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-244	Campanella umbellaria	SRR23937117_24218	22	501	-	19	U-244	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-245	Campanella umbellaria	SRR23937117_24218	508	803	-	12	U-245	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-246	Campanella umbellaria	SRR23937117_24622	1700	2021	+	13	U-246	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-247	Campanella umbellaria	SRR23937117_246951	12	448	+	19	U-207	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-248	Campanella umbellaria	SRR23937117_24713	127	474	+	14	U-248	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-249	Campanella umbellaria	SRR23937117_25003	938	1192	+	11	U-249	0			5	DNA - no eligible join	0	0	0	0	0	0	0
+U-250	Campanella umbellaria	SRR23937117_25185	2508	2847	+	14	U-250	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-251	Campanella umbellaria	SRR23937117_25299	223	1419	+	49	U-251	1			3	DNA - no RNA match	29	0	0	0	0	0	0
+U-252	Campanella umbellaria	SRR23937117_25299	1446	2538	+	45	U-252	0			2	DNA - no RNA match	25	0	0	0	0	0	0
+U-253	Campanella umbellaria	SRR23937117_25299	2745	3608	+	36	U-253	0			1	DNA - no RNA match	16	0	0	0	0	0	0
+U-254	Campanella umbellaria	SRR23937117_25299	3632	4026	+	16	U-254	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-255	Campanella umbellaria	SRR23937117_2535	17	353	+	14	U-255	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-256	Campanella umbellaria	SRR23937117_254877	21	366	-	14	U-256	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-257	Campanella umbellaria	SRR23937117_25815	1512	1955	+	19	U-257	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-258	Campanella umbellaria	SRR23937117_25998	4	230	-	10	U-258	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-259	Campanella umbellaria	SRR23937117_26036	19	582	-	23	U-259	1			1	DNA - no RNA match	3	0	0	0	0	0	0
+U-260	Campanella umbellaria	SRR23937117_2605	6	464	+	19	U-19	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-261	Campanella umbellaria	SRR23937117_26050	158	699	+	21	U-261	0			0	DNA - no RNA match	1	0	0	0	0	0	0
+U-262	Campanella umbellaria	SRR23937117_26189	5	254	-	11	U-262	1			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-263	Campanella umbellaria	SRR23937117_26205	3208	4147	-	38	U-263	0			0	DNA - no RNA match	18	0	0	0	0	0	0
+U-264	Campanella umbellaria	SRR23937117_26205	4172	5031	-	35	U-264	0			0	DNA - no RNA match	15	0	0	0	0	0	0
+U-265	Campanella umbellaria	SRR23937117_264380	17	272	+	11	U-265	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-266	Campanella umbellaria	SRR23937117_26700	0	300	+	12	U-266	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-267	Campanella umbellaria	SRR23937117_26991	528	1035	+	22	U-267	0	93		10	DNA - no RNA match	2	0	0	0	0	0	0
+U-268	Campanella umbellaria	SRR23937117_27253	1582	1948	+	15	U-268	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-269	Campanella umbellaria	SRR23937117_27253	1976	2943	+	39	U-269	0			4	DNA - no RNA match	19	0	0	0	0	0	0
+U-270	Campanella umbellaria	SRR23937117_27253	3021	3552	+	21	U-270	0			6	DNA - no RNA match	1	0	0	0	0	0	0
+U-271	Campanella umbellaria	SRR23937117_2732	26	395	+	15	U-271	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-272	Campanella umbellaria	SRR23937117_27324	0	664	+	27	U-272	0			0	DNA - no RNA match	7	0	0	0	0	0	0
+U-273	Campanella umbellaria	SRR23937117_27324	688	931	+	10	U-273	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-274	Campanella umbellaria	SRR23937117_27324	1011	1734	+	29	U-274	1			0	DNA - no RNA match	9	0	0	0	0	0	0
+U-275	Campanella umbellaria	SRR23937117_27324	1760	2117	+	15	U-275	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-276	Campanella umbellaria	SRR23937117_27324	2131	2469	+	14	U-276	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-277	Campanella umbellaria	SRR23937117_27346	5	326	-	13	U-277	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-278	Campanella umbellaria	SRR23937117_27381	17	763	+	30	U-278	0			0	DNA - no RNA match	10	0	0	0	0	0	0
+U-279	Campanella umbellaria	SRR23937117_27381	790	1109	+	13	U-279	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-280	Campanella umbellaria	SRR23937117_27381	1112	1448	+	14	U-280	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-281	Campanella umbellaria	SRR23937117_27381	1459	1697	+	10	U-281	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-282	Campanella umbellaria	SRR23937117_27466	11	574	+	22	U-282	0			0	DNA - no RNA match	2	0	0	0	0	0	0
+U-283	Campanella umbellaria	SRR23937117_274671	8	356	-	14	U-72	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-284	Campanella umbellaria	SRR23937117_28001	10	246	-	10	U-284	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-285	Campanella umbellaria	SRR23937117_2802	20	296	+	12	U-280	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-286	Campanella umbellaria	SRR23937117_2804	22	1169	-	46	U-286	0			1	DNA - no RNA match	26	0	0	0	0	0	0
+U-287	Campanella umbellaria	SRR23937117_28060	8	261	-	10	U-287	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-288	Campanella umbellaria	SRR23937117_28078	770	1041	-	11	U-288	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-289	Campanella umbellaria	SRR23937117_28078	3203	3485	+	12	U-289	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-290	Campanella umbellaria	SRR23937117_281648	10	331	+	13	U-174	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-291	Campanella umbellaria	SRR23937117_282635	94	360	-	11	U-291	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-292	Campanella umbellaria	SRR23937117_28358	4	506	-	20	U-292	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-293	Campanella umbellaria	SRR23937117_28528	19	390	-	15	U-293	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-294	Campanella umbellaria	SRR23937117_28787	19	308	-	12	U-294	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-295	Campanella umbellaria	SRR23937117_28844	3	256	+	10	U-87	0			4	DNA - no eligible join	0	0	0	0	0	0	0
+U-296	Campanella umbellaria	SRR23937117_28845	0	341	+	14	U-87	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-297	Campanella umbellaria	SRR23937117_28855	914	1255	-	14	U-297	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-298	Campanella umbellaria	SRR23937117_28885	10	623	-	25	U-298	1			7	DNA - no RNA match	5	0	0	0	0	0	0
+U-299	Campanella umbellaria	SRR23937117_29267	1005	1679	-	27	U-299	0			0	DNA - no RNA match	7	0	0	0	0	0	0
+U-300	Campanella umbellaria	SRR23937117_29267	1704	2021	-	13	U-300	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-301	Campanella umbellaria	SRR23937117_29976	1357	1618	-	11	U-301	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-302	Campanella umbellaria	SRR23937117_30186	111	356	-	10	U-17	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-303	Campanella umbellaria	SRR23937117_3050	3182	3425	-	10	U-303	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-304	Campanella umbellaria	SRR23937117_30966	321	766	+	18	U-304	1			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-305	Campanella umbellaria	SRR23937117_31116	1475	1769	+	12	U-305	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-306	Campanella umbellaria	SRR23937117_31116	2116	2529	+	17	U-306	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-307	Campanella umbellaria	SRR23937117_31116	2557	2849	+	12	U-307	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-308	Campanella umbellaria	SRR23937117_31296	12	358	+	14	U-308	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-309	Campanella umbellaria	SRR23937117_318937	195	475	-	12	U-309	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-310	Campanella umbellaria	SRR23937117_3212	1541	2056	-	21	U-310	0			1	DNA - no RNA match	1	0	0	0	0	0	0
+U-311	Campanella umbellaria	SRR23937117_3212	2108	2427	-	13	U-311	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-312	Campanella umbellaria	SRR23937117_3212	2431	3552	-	45	U-312	0			3	DNA - no RNA match	25	0	0	0	0	0	0
+U-313	Campanella umbellaria	SRR23937117_322851	18	399	-	15	U-313	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-314	Campanella umbellaria	SRR23937117_32400	13	258	+	10	U-314	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-315	Campanella umbellaria	SRR23937117_32565	40	321	+	11	U-315	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-316	Campanella umbellaria	SRR23937117_32600	19	293	-	11	U-316	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-317	Campanella umbellaria	SRR23937117_32602	2	491	-	20	U-317	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-318	Campanella umbellaria	SRR23937117_32687	12	701	+	27	U-318	0			0	DNA - no RNA match	7	0	0	0	0	0	0
+U-319	Campanella umbellaria	SRR23937117_330069	13	282	+	11	U-319	1			6	DNA - no eligible join	0	0	0	0	0	0	0
+U-320	Campanella umbellaria	SRR23937117_333979	13	248	-	10	U-320	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-321	Campanella umbellaria	SRR23937117_333979	253	537	-	12	U-280	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-322	Campanella umbellaria	SRR23937117_33755	1005	1514	+	20	U-322	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-323	Campanella umbellaria	SRR23937117_33755	1545	1902	+	14	U-323	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-324	Campanella umbellaria	SRR23937117_33755	2002	2868	+	34	U-324	0			0	DNA - no RNA match	14	0	0	0	0	0	0
+U-325	Campanella umbellaria	SRR23937117_33755	2980	3333	+	14	U-325	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-326	Campanella umbellaria	SRR23937117_34051	10	310	-	12	U-326	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-327	Campanella umbellaria	SRR23937117_34286	11	283	+	11	U-327	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-328	Campanella umbellaria	SRR23937117_35013	2577	2824	+	11	U-328	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-329	Campanella umbellaria	SRR23937117_35013	3062	3294	+	10	U-329	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-330	Campanella umbellaria	SRR23937117_35013	3509	3759	+	11	U-330	0			6	DNA - no eligible join	0	0	0	0	0	0	0
+U-331	Campanella umbellaria	SRR23937117_35013	3916	4338	+	18	U-331	0			5	DNA - no eligible join	0	0	0	0	0	0	0
+U-332	Campanella umbellaria	SRR23937117_35301	120	752	+	27	U-332	1			1	DNA - no RNA match	7	0	0	0	0	0	0
+U-333	Campanella umbellaria	SRR23937117_35804	1	304	+	12	U-333	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-334	Campanella umbellaria	SRR23937117_35909	153	507	-	15	U-334	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-335	Campanella umbellaria	SRR23937117_35931	7	353	+	14	U-335	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-336	Campanella umbellaria	SRR23937117_35961	2208	2668	-	18	U-336	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-337	Campanella umbellaria	SRR23937117_35961	2688	3241	-	22	U-337	0			0	DNA - no RNA match	2	0	0	0	0	0	0
+U-338	Campanella umbellaria	SRR23937117_36834	555	854	-	12	U-338	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-339	Campanella umbellaria	SRR23937117_36935	1605	1860	-	10	U-339	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-340	Campanella umbellaria	SRR23937117_36935	1886	2210	-	13	U-340	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-341	Campanella umbellaria	SRR23937117_37463	0	325	+	13	U-341	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-342	Campanella umbellaria	SRR23937117_38251	7	548	+	22	U-342	0			0	DNA - no RNA match	2	0	0	0	0	0	0
+U-343	Campanella umbellaria	SRR23937117_38260	5	335	-	12	U-343	0			5	DNA - no eligible join	0	0	0	0	0	0	0
+U-344	Campanella umbellaria	SRR23937117_38753	13	846	-	34	U-344	0			0	DNA - no RNA match	14	0	0	0	0	0	0
+U-345	Campanella umbellaria	SRR23937117_38753	870	1274	-	16	U-345	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-346	Campanella umbellaria	SRR23937117_38798	10	282	+	11	U-346	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-347	Campanella umbellaria	SRR23937117_38907	11	259	+	10	U-347	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-348	Campanella umbellaria	SRR23937117_38946	13	605	-	24	U-348	0			0	DNA - no RNA match	4	0	0	0	0	0	0
+U-349	Campanella umbellaria	SRR23937117_3951	703	1242	+	23	U-349	0			0	DNA - no RNA match	3	0	0	0	0	0	0
+U-350	Campanella umbellaria	SRR23937117_3983	13	788	-	32	U-350	1			0	DNA - no RNA match	12	0	0	0	0	0	0
+U-351	Campanella umbellaria	SRR23937117_39941	371	750	+	15	U-345	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-352	Campanella umbellaria	SRR23937117_39941	974	1495	+	21	U-344	0			3	DNA - no RNA match	1	0	0	0	0	0	0
+U-353	Campanella umbellaria	SRR23937117_40134	22	543	-	21	U-353	1			0	DNA - no RNA match	1	0	0	0	0	0	0
+U-354	Campanella umbellaria	SRR23937117_40185	5	433	+	17	U-87	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-355	Campanella umbellaria	SRR23937117_40870	11	394	+	16	U-355	0			4	DNA - no eligible join	0	0	0	0	0	0	0
+U-356	Campanella umbellaria	SRR23937117_41001	30	1063	+	41	U-164	0			0	DNA - no RNA match	21	0	0	0	0	0	0
+U-357	Campanella umbellaria	SRR23937117_41189	144	395	+	10	U-357	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-358	Campanella umbellaria	SRR23937117_42033	7	299	+	12	U-358	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-359	Campanella umbellaria	SRR23937117_42192	11	290	+	11	U-359	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-360	Campanella umbellaria	SRR23937117_42192	322	772	+	18	U-360	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-361	Campanella umbellaria	SRR23937117_42501	178	478	+	13	U-361	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-362	Campanella umbellaria	SRR23937117_42501	545	967	+	17	U-362	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-363	Campanella umbellaria	SRR23937117_44822	48	291	-	10	U-363	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-364	Campanella umbellaria	SRR23937117_44862	75	343	-	11	U-84	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-365	Campanella umbellaria	SRR23937117_4510	6478	6960	+	20	U-365	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-366	Campanella umbellaria	SRR23937117_45759	6	352	+	14	U-366	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-367	Campanella umbellaria	SRR23937117_46266	272	775	-	20	U-79	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-368	Campanella umbellaria	SRR23937117_46775	812	1158	+	14	U-368	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-369	Campanella umbellaria	SRR23937117_46788	1	249	-	10	U-369	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-370	Campanella umbellaria	SRR23937117_47212	3	361	+	14	U-370	1			4	DNA - no eligible join	0	0	0	0	0	0	0
+U-371	Campanella umbellaria	SRR23937117_4842	1429	1661	+	10	U-371	0			4	DNA - no eligible join	0	0	0	0	0	0	0
+U-372	Campanella umbellaria	SRR23937117_48456	848	1584	+	30	U-372	0			0	DNA - no RNA match	10	0	0	0	0	0	0
+U-373	Campanella umbellaria	SRR23937117_4850	5440	5856	-	18	U-373	0			4	DNA - no eligible join	0	0	0	0	0	0	0
+U-374	Campanella umbellaria	SRR23937117_48909	13	309	-	12	U-374	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-375	Campanella umbellaria	SRR23937117_4946	48	530	+	20	U-375	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-376	Campanella umbellaria	SRR23937117_49722	0	371	-	15	U-376	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-377	Campanella umbellaria	SRR23937117_50056	39	278	+	10	U-377	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-378	Campanella umbellaria	SRR23937117_50394	8	287	-	11	U-378	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-379	Campanella umbellaria	SRR23937117_50399	10	310	-	12	U-379	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-380	Campanella umbellaria	SRR23937117_5050	297	552	+	10	U-380	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-381	Campanella umbellaria	SRR23937117_50544	6	353	+	14	U-381	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-382	Campanella umbellaria	SRR23937117_50771	14	286	+	11	U-382	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-383	Campanella umbellaria	SRR23937117_51255	17	517	-	20	U-383	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-384	Campanella umbellaria	SRR23937117_5212	1	493	-	20	U-384	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-385	Campanella umbellaria	SRR23937117_52455	14	344	-	13	U-385	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-386	Campanella umbellaria	SRR23937117_52962	0	288	-	12	U-386	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-387	Campanella umbellaria	SRR23937117_53247	0	299	+	12	U-387	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-388	Campanella umbellaria	SRR23937117_5326	2098	2392	-	12	U-200	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-389	Campanella umbellaria	SRR23937117_53722	12	302	-	12	U-164	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-390	Campanella umbellaria	SRR23937117_54366	13	391	-	15	U-390	0			3	DNA - no eligible join	0	0	0	0	0	0	0
+U-391	Campanella umbellaria	SRR23937117_54366	400	806	-	17	U-391	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-392	Campanella umbellaria	SRR23937117_54667	370	667	+	12	U-392	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-393	Campanella umbellaria	SRR23937117_55006	55	577	-	21	U-41	0			1	DNA - no RNA match	1	0	0	0	0	0	0
+U-394	Campanella umbellaria	SRR23937117_55140	17	597	+	23	U-394	0			1	DNA - no RNA match	3	0	0	0	0	0	0
+U-395	Campanella umbellaria	SRR23937117_55259	123	465	+	14	U-395	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-396	Campanella umbellaria	SRR23937117_55332	246	504	-	11	U-396	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-397	Campanella umbellaria	SRR23937117_55354	11	455	+	18	U-397	0			5	DNA - no eligible join	0	0	0	0	0	0	0
+U-398	Campanella umbellaria	SRR23937117_5609	38	366	+	13	U-385	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-399	Campanella umbellaria	SRR23937117_56139	56	351	-	12	U-399	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-400	Campanella umbellaria	SRR23937117_56233	14	258	+	10	U-396	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-401	Campanella umbellaria	SRR23937117_56460	1107	1361	+	11	U-401	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-402	Campanella umbellaria	SRR23937117_56623	14	340	+	13	U-402	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-403	Campanella umbellaria	SRR23937117_57485	18	259	-	10	U-403	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-404	Campanella umbellaria	SRR23937117_58067	130	485	+	14	U-404	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-405	Campanella umbellaria	SRR23937117_5850	93	521	-	17	U-405	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-406	Campanella umbellaria	SRR23937117_58924	49	370	-	12	U-406	0			5	DNA - no eligible join	0	0	0	0	0	0	0
+U-407	Campanella umbellaria	SRR23937117_59013	26	510	-	20	U-344	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-408	Campanella umbellaria	SRR23937117_59574	1685	2495	-	35	U-408	0			0	DNA - no RNA match	15	0	0	0	0	0	0
+U-409	Campanella umbellaria	SRR23937117_597	3557	3880	+	13	U-409	0			3	DNA - no eligible join	0	0	0	0	0	0	0
+U-410	Campanella umbellaria	SRR23937117_597	3904	4275	+	15	U-410	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-411	Campanella umbellaria	SRR23937117_597	4300	4869	+	23	U-411	0			3	DNA - no RNA match	3	0	0	0	0	0	0
+U-412	Campanella umbellaria	SRR23937117_59913	17	392	-	15	U-412	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-413	Campanella umbellaria	SRR23937117_60013	6	322	+	13	U-413	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-414	Campanella umbellaria	SRR23937117_60419	316	560	+	10	U-414	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-415	Campanella umbellaria	SRR23937117_60630	20	360	+	14	U-415	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-416	Campanella umbellaria	SRR23937117_60665	120	417	+	12	U-416	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-417	Campanella umbellaria	SRR23937117_61346	11	256	-	10	U-417	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-418	Campanella umbellaria	SRR23937117_61595	45	295	-	10	U-418	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-419	Campanella umbellaria	SRR23937117_61606	253	558	+	12	U-419	1			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-420	Campanella umbellaria	SRR23937117_61606	589	882	+	12	U-420	0			4	DNA - no eligible join	0	0	0	0	0	0	0
+U-421	Campanella umbellaria	SRR23937117_61615	8	523	-	21	U-421	0			1	DNA - no RNA match	1	0	0	0	0	0	0
+U-422	Campanella umbellaria	SRR23937117_61615	547	1066	-	21	U-422	0			0	DNA - no RNA match	1	0	0	0	0	0	0
+U-423	Campanella umbellaria	SRR23937117_62885	17	384	+	15	U-423	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-424	Campanella umbellaria	SRR23937117_63210	148	432	+	12	U-424	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-425	Campanella umbellaria	SRR23937117_63238	11	351	-	14	U-425	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-426	Campanella umbellaria	SRR23937117_63786	18	370	-	14	U-426	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-427	Campanella umbellaria	SRR23937117_63933	203	511	+	12	U-427	0			3	DNA - no eligible join	0	0	0	0	0	0	0
+U-428	Campanella umbellaria	SRR23937117_65272	19	844	-	33	U-428	1			1	DNA - no RNA match	13	0	0	0	0	0	0
+U-429	Campanella umbellaria	SRR23937117_65272	876	1534	-	27	U-429	1			0	DNA - no RNA match	7	0	0	0	0	0	0
+U-430	Campanella umbellaria	SRR23937117_65341	1224	1888	+	27	U-430	0			3	DNA - no RNA match	7	0	0	0	0	0	0
+U-431	Campanella umbellaria	SRR23937117_65951	19	372	-	14	U-431	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-432	Campanella umbellaria	SRR23937117_66224	6	350	+	14	U-41	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-433	Campanella umbellaria	SRR23937117_663	60	373	+	13	U-433	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-434	Campanella umbellaria	SRR23937117_6643	17941	18510	+	24	U-434	1			7	DNA - no RNA match	4	0	0	0	0	0	0
+U-435	Campanella umbellaria	SRR23937117_6643	18533	18902	+	16	U-435	0			7	DNA - no eligible join	0	0	0	0	0	0	0
+U-436	Campanella umbellaria	SRR23937117_67783	3	318	-	13	U-436	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-437	Campanella umbellaria	SRR23937117_68903	0	364	-	14	U-437	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-438	Campanella umbellaria	SRR23937117_68950	11	407	-	16	U-438	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-439	Campanella umbellaria	SRR23937117_69590	312	561	+	11	U-439	1			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-440	Campanella umbellaria	SRR23937117_70003	10	334	+	13	U-440	0			3	DNA - no eligible join	0	0	0	0	0	0	0
+U-441	Campanella umbellaria	SRR23937117_70502	14	332	+	13	U-441	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-442	Campanella umbellaria	SRR23937117_70546	265	561	+	12	U-442	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-443	Campanella umbellaria	SRR23937117_70635	1271	1525	-	11	U-443	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-444	Campanella umbellaria	SRR23937117_70654	16	293	+	11	U-444	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-445	Campanella umbellaria	SRR23937117_70696	2	922	+	39	U-445	0			0	DNA - no RNA match	19	0	0	0	0	0	0
+U-446	Campanella umbellaria	SRR23937117_71233	20	444	-	18	U-446	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-447	Campanella umbellaria	SRR23937117_71968	0	280	+	11	U-24	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-448	Campanella umbellaria	SRR23937117_72403	17	259	-	10	U-448	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-449	Campanella umbellaria	SRR23937117_73241	471	762	-	12	U-449	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-450	Campanella umbellaria	SRR23937117_74664	0	243	+	10	U-450	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-451	Campanella umbellaria	SRR23937117_75686	55	304	+	10	U-451	0			3	DNA - no eligible join	0	0	0	0	0	0	0
+U-452	Campanella umbellaria	SRR23937117_75692	0	333	+	14	U-452	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-453	Campanella umbellaria	SRR23937117_77746	117	430	+	13	U-453	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-454	Campanella umbellaria	SRR23937117_78195	1	266	+	11	U-72	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-455	Campanella umbellaria	SRR23937117_7831	479	922	+	18	U-455	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-456	Campanella umbellaria	SRR23937117_7831	949	1267	+	13	U-456	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-457	Campanella umbellaria	SRR23937117_7831	3906	4572	-	28	U-457	1			0	DNA - no RNA match	8	0	0	0	0	0	0
+U-458	Campanella umbellaria	SRR23937117_7838	783	1095	-	12	U-458	0			8	DNA - no eligible join	0	0	0	0	0	0	0
+U-459	Campanella umbellaria	SRR23937117_7838	1125	1373	-	10	U-459	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-460	Campanella umbellaria	SRR23937117_7853	2314	2761	+	19	U-460	1			5	DNA - no eligible join	0	0	0	0	0	0	0
+U-461	Campanella umbellaria	SRR23937117_7932	5	330	+	13	U-461	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-462	Campanella umbellaria	SRR23937117_79428	98	1210	+	44	U-462	1			1	DNA - no RNA match	24	0	0	0	0	0	0
+U-463	Campanella umbellaria	SRR23937117_79428	1242	1482	+	10	U-463	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-464	Campanella umbellaria	SRR23937117_80161	67	584	+	21	U-464	0			0	DNA - no RNA match	1	0	0	0	0	0	0
+U-465	Campanella umbellaria	SRR23937117_81077	14	391	-	15	U-465	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-466	Campanella umbellaria	SRR23937117_81465	345	574	-	10	U-466	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-467	Campanella umbellaria	SRR23937117_81614	15	281	+	11	U-23	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-468	Campanella umbellaria	SRR23937117_81995	320	588	-	11	U-468	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-469	Campanella umbellaria	SRR23937117_83409	443	782	-	14	U-469	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-470	Campanella umbellaria	SRR23937117_83480	31	345	+	13	U-470	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-471	Campanella umbellaria	SRR23937117_84268	453	1000	-	22	U-471	1			3	DNA - no RNA match	2	0	0	0	0	0	0
+U-472	Campanella umbellaria	SRR23937117_84632	8	370	-	15	U-472	1			3	DNA - no eligible join	0	0	0	0	0	0	0
+U-473	Campanella umbellaria	SRR23937117_84642	210	578	-	15	U-473	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-474	Campanella umbellaria	SRR23937117_85400	18	411	-	16	U-474	0			3	DNA - no eligible join	0	0	0	0	0	0	0
+U-475	Campanella umbellaria	SRR23937117_8547	647	1008	+	15	U-475	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-476	Campanella umbellaria	SRR23937117_86058	225	550	-	13	U-476	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-477	Campanella umbellaria	SRR23937117_86303	2	300	-	12	U-477	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-478	Campanella umbellaria	SRR23937117_86771	11	567	+	22	U-79	1			0	DNA - no RNA match	2	0	0	0	0	0	0
+U-479	Campanella umbellaria	SRR23937117_869	242	477	+	10	U-479	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-480	Campanella umbellaria	SRR23937117_87059	12	311	-	12	U-480	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-481	Campanella umbellaria	SRR23937117_87075	17	336	+	13	U-23	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-482	Campanella umbellaria	SRR23937117_8847	7788	8215	-	18	U-482	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-483	Campanella umbellaria	SRR23937117_8847	8827	9221	-	17	U-483	0	74		5	DNA - no eligible join	0	0	0	0	0	0	0
+U-484	Campanella umbellaria	SRR23937117_89017	8	291	-	12	U-484	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-485	Campanella umbellaria	SRR23937117_90034	0	488	+	19	U-485	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-486	Campanella umbellaria	SRR23937117_90061	18	511	-	20	U-486	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-487	Campanella umbellaria	SRR23937117_9015	8	274	-	11	U-487	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-488	Campanella umbellaria	SRR23937117_9015	279	533	-	10	U-488	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-489	Campanella umbellaria	SRR23937117_91505	92	357	-	11	U-489	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-490	Campanella umbellaria	SRR23937117_91652	20	313	-	12	U-74	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-491	Campanella umbellaria	SRR23937117_91716	5	298	-	12	U-491	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-492	Campanella umbellaria	SRR23937117_91869	17	260	+	10	U-492	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-493	Campanella umbellaria	SRR23937117_92047	4	475	-	19	U-382	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-494	Campanella umbellaria	SRR23937117_92100	259	614	+	16	U-494	0			12	DNA - no eligible join	0	0	0	0	0	0	0
+U-495	Campanella umbellaria	SRR23937117_92198	4	478	-	19	U-495	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-496	Campanella umbellaria	SRR23937117_92779	22	314	+	12	U-496	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-497	Campanella umbellaria	SRR23937117_92846	89	533	-	18	U-497	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-498	Campanella umbellaria	SRR23937117_92989	194	457	-	11	U-498	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-499	Campanella umbellaria	SRR23937117_92989	521	823	-	12	U-499	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-500	Campanella umbellaria	SRR23937117_93533	50	392	-	14	U-500	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-501	Campanella umbellaria	SRR23937117_93553	17	406	+	16	U-501	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-502	Campanella umbellaria	SRR23937117_93662	94	404	-	13	U-502	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-503	Campanella umbellaria	SRR23937117_93914	101	501	-	16	U-72	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-504	Campanella umbellaria	SRR23937117_93914	525	849	-	13	U-385	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-505	Campanella umbellaria	SRR23937117_9408	90	364	-	11	U-505	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-506	Campanella umbellaria	SRR23937117_94688	21	326	-	12	U-506	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-507	Campanella umbellaria	SRR23937117_9709	387	739	-	15	U-507	0			3	DNA - no eligible join	0	0	0	0	0	0	0
+U-508	Campanella umbellaria	SRR23937117_97205	4	303	-	12	U-508	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+U-509	Campanella umbellaria	SRR23937117_97386	26	377	-	14	U-509	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+U-510	Campanella umbellaria	SRR23937117_97557	21	588	-	23	U-510	0			0	DNA - no RNA match	3	0	0	0	0	0	0
+U-511	Campanella umbellaria	SRR23937117_97557	596	1091	-	20	U-511	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-512	Campanella umbellaria	SRR23937117_98275	261	533	-	11	U-512	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-513	Campanella umbellaria	SRR23937117_99017	1	336	+	14	U-513	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+U-514	Campanella umbellaria	SRR23937117_99225	9	280	+	11	U-514	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+P-000	Epistylis sp. 3	SRR23937120_11964	173	605	-	18	P-0	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+P-001	Epistylis sp. 3	SRR23937120_15634	206	460	-	11	P-1	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+P-002	Epistylis sp. 3	SRR23937120_25081	229	458	-	10	P-2	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+P-003	Epistylis sp. 3	SRR23937120_6677	36	391	+	15	P-3	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+P-004	Epistylis sp. 3	SRR23937120_768	29	252	+	10	P-4	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+P-005	Epistylis sp. 3	SRR23937120_769672	1	226	-	10	P-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+A-000	Epistylis anastatica	SRR36166457_121983	65	352	-	12	A-0	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+A-001	Epistylis anastatica	SRR36166457_12597	8	269	+	11	A-1	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+A-002	Epistylis anastatica	SRR36166457_126836	4	297	+	13	A-2	1			3	DNA - no eligible join	0	0	0	0	0	0	0
+A-003	Epistylis anastatica	SRR36166457_129496	19	280	+	11	A-0	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+A-004	Epistylis anastatica	SRR36166457_15386	8	278	-	11	A-4	0			3	DNA - no eligible join	0	0	0	0	0	0	0
+A-005	Epistylis anastatica	SRR36166457_15386	283	637	-	15	A-5	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+A-006	Epistylis anastatica	SRR36166457_176718	0	304	-	13	A-6	1			2	DNA - no eligible join	0	0	0	0	0	0	0
+A-007	Epistylis anastatica	SRR36166457_18171	6	473	+	20	A-7	0			6	DNA - no eligible join	0	0	0	0	0	0	0
+A-008	Epistylis anastatica	SRR36166457_30282	49	322	-	12	A-8	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+A-009	Epistylis anastatica	SRR36166457_3207	3	402	-	17	A-9	0			3	DNA - no eligible join	0	0	0	0	0	0	0
+A-010	Epistylis anastatica	SRR36166457_3207	430	662	-	10	A-10	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+A-011	Epistylis anastatica	SRR36166457_3207	665	1043	-	16	A-11	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+A-012	Epistylis anastatica	SRR36166457_3359	2070	2303	-	10	A-12	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+A-013	Epistylis anastatica	SRR36166457_34092	244	1038	+	30	A-13	0			2	DNA - genus comparison only	10	0	0	0	0	0	0
+A-014	Epistylis anastatica	SRR36166457_37842	11	297	-	12	A-14	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+A-015	Epistylis anastatica	SRR36166457_39735	75	367	+	13	A-15	1			3	DNA - no eligible join	0	0	0	0	0	0	0
+A-016	Epistylis anastatica	SRR36166457_40840	67	937	-	37	A-16	0			9	DNA - genus comparison only	17	0	0	0	0	0	0
+A-017	Epistylis anastatica	SRR36166457_43914	208	458	-	11	A-17	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+A-018	Epistylis anastatica	SRR36166457_4517	233	549	+	14	A-18	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+A-019	Epistylis anastatica	SRR36166457_45764	117	434	+	14	A-19	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+A-020	Epistylis anastatica	SRR36166457_52373	913	1189	+	12	A-20	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+A-021	Epistylis anastatica	SRR36166457_52373	1201	1451	+	11	A-21	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+A-022	Epistylis anastatica	SRR36166457_58420	18	268	-	11	A-22	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+A-023	Epistylis anastatica	SRR36166457_62377	327	688	+	16	A-23	1	8	8	1	DNA - no eligible join	0	0	0	0	0	0	0
+A-024	Epistylis anastatica	SRR36166457_62598	182	513	-	14	A-24	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+A-025	Epistylis anastatica	SRR36166457_68331	348	575	-	10	A-25	1			2	DNA - no eligible join	0	0	0	0	0	0	0
+A-026	Epistylis anastatica	SRR36166457_69494	84	422	-	15	A-26	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+A-027	Epistylis anastatica	SRR36166457_69584	723	1041	+	14	A-27	0			4	DNA - no eligible join	0	0	0	0	0	0	0
+A-028	Epistylis anastatica	SRR36166457_7643	145	417	+	12	A-28	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+A-029	Epistylis anastatica	SRR36166457_78457	23	655	-	26	A-29	0			1	DNA - genus comparison only	6	0	0	0	0	0	0
+A-030	Epistylis anastatica	SRR36166457_8188	1116	1539	-	17	A-30	0			4	DNA - no eligible join	0	0	0	0	0	0	0
+A-031	Epistylis anastatica	SRR36166457_8188	1718	1965	-	10	A-31	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+A-032	Epistylis anastatica	SRR36166457_82858	243	658	+	18	A-32	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+A-033	Epistylis anastatica	SRR36166457_85675	19	246	+	10	A-33	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+A-034	Epistylis anastatica	SRR36166457_89174	21	279	+	11	A-34	0			3	DNA - no eligible join	0	0	0	0	0	0	0
+A-035	Epistylis anastatica	SRR36166457_89696	4	234	+	10	A-35	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+A-036	Epistylis anastatica	SRR36166457_92137	1	228	+	10	A-36	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+A-037	Epistylis anastatica	SRR36166457_94122	20	245	+	10	A-37	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+A-038	Epistylis anastatica	SRR36166457_98335	21	273	+	11	A-38	0	9	22	0	DNA - no eligible join	0	0	0	0	0	0	0
+N-000	Zoothamnium parahinketes	SRR36166451_52704	56	493	+	19	N-0	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+N-001	Zoothamnium parahinketes	SRR36166451_6744	2018	2417	+	17	N-1	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+H-000	Thuricola sp.	SRR36166453_102466	303	798	+	23	H-0	0	26	33	0	DNA - genus comparison only	3	0	0	0	0	0	0
+H-001	Thuricola sp.	SRR36166453_102575	1	450	+	21	H-1	1			3	DNA - genus comparison only	1	0	0	0	0	0	0
+H-002	Thuricola sp.	SRR36166453_102575	455	1010	+	26	H-2	0			1	DNA - genus comparison only	6	0	0	0	0	0	0
+H-003	Thuricola sp.	SRR36166453_103339	24	436	+	19	H-3	1	21	40	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-004	Thuricola sp.	SRR36166453_103418	17	274	+	12	H-4	1	37	39	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-005	Thuricola sp.	SRR36166453_104118	6	241	-	11	H-5	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-006	Thuricola sp.	SRR36166453_106652	19	304	-	13	H-6	1	86		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-007	Thuricola sp.	SRR36166453_112862	31	337	-	14	H-7	0	9	45	1	DNA - no eligible join	0	0	0	0	0	0	0
+H-008	Thuricola sp.	SRR36166453_11414	2	287	-	13	H-8	1	44	67	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-009	Thuricola sp.	SRR36166453_115198	24	238	-	10	H-9	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-010	Thuricola sp.	SRR36166453_11666	656	1366	-	33	H-10	0			2	DNA - genus comparison only	13	0	0	0	0	0	0
+H-011	Thuricola sp.	SRR36166453_11801	708	1487	+	36	H-11	0	19	34	1	DNA - genus comparison only	16	0	0	0	0	0	0
+H-012	Thuricola sp.	SRR36166453_11815	8134	8757	-	29	H-12	0	64		4	DNA - genus comparison only	9	0	0	0	0	0	0
+H-013	Thuricola sp.	SRR36166453_11860	1853	2109	-	12	H-13	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-014	Thuricola sp.	SRR36166453_121230	3	221	+	10	H-14	1	99		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-015	Thuricola sp.	SRR36166453_12453	2	454	+	21	H-15	0		85	1	DNA - genus comparison only	1	0	0	0	0	0	0
+H-016	Thuricola sp.	SRR36166453_12601	296	727	+	20	H-16	1	24		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-017	Thuricola sp.	SRR36166453_12975	3266	4448	+	54	H-17	0	1	5	3	DNA - genus comparison only	34	0	0	0	0	0	0
+H-018	Thuricola sp.	SRR36166453_13679	1452	1708	-	12	H-18	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-019	Thuricola sp.	SRR36166453_13892	1227	1438	+	10	H-19	1			2	DNA - no eligible join	0	0	0	0	0	0	0
+H-020	Thuricola sp.	SRR36166453_13951	345	713	+	17	H-20	1	62		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-021	Thuricola sp.	SRR36166453_13951	1015	2080	+	49	H-21	0	5	13	1	DNA - genus comparison only	29	0	0	0	0	0	0
+H-022	Thuricola sp.	SRR36166453_13952	131	343	+	10	H-22	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-023	Thuricola sp.	SRR36166453_14925	3465	3703	+	11	H-23	1	57	32	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-024	Thuricola sp.	SRR36166453_16236	13	229	+	10	H-24	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-025	Thuricola sp.	SRR36166453_17527	734	954	-	10	H-25	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-026	Thuricola sp.	SRR36166453_17723	811	1230	-	19	H-26	1	42	74	1	DNA - no eligible join	0	0	0	0	0	0	0
+H-027	Thuricola sp.	SRR36166453_18126	4166	4583	+	19	H-27	1	8	15	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-028	Thuricola sp.	SRR36166453_1976	1495	2277	-	36	H-28	1	10	37	5	DNA - genus comparison only	16	0	0	0	0	0	0
+H-029	Thuricola sp.	SRR36166453_1976	2300	2538	-	11	H-29	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-030	Thuricola sp.	SRR36166453_19779	630	933	+	14	H-30	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-031	Thuricola sp.	SRR36166453_19779	2232	2494	+	12	H-31	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-032	Thuricola sp.	SRR36166453_19937	0	281	+	13	H-32	0	72		1	DNA - no eligible join	0	0	0	0	0	0	0
+H-033	Thuricola sp.	SRR36166453_20342	12	227	+	10	H-33	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-034	Thuricola sp.	SRR36166453_2305	71	503	+	20	H-34	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+H-035	Thuricola sp.	SRR36166453_2305	1950	2318	+	17	H-35	1	38		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-036	Thuricola sp.	SRR36166453_23103	854	1139	-	13	H-36	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-037	Thuricola sp.	SRR36166453_23103	1249	1661	-	19	H-37	0	4	14	1	DNA - no eligible join	0	0	0	0	0	0	0
+H-038	Thuricola sp.	SRR36166453_23103	1684	2005	-	15	H-38	0			2	DNA - no eligible join	0	0	0	0	0	0	0
+H-039	Thuricola sp.	SRR36166453_2339	4221	4502	+	13	H-39	0	45		2	DNA - no eligible join	0	0	0	0	0	0	0
+H-040	Thuricola sp.	SRR36166453_24362	323	626	-	14	H-40	0	40		1	DNA - no eligible join	0	0	0	0	0	0	0
+H-041	Thuricola sp.	SRR36166453_24362	647	883	-	11	H-41	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-042	Thuricola sp.	SRR36166453_24362	1168	1426	-	12	H-42	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-043	Thuricola sp.	SRR36166453_25272	17	922	-	42	H-11	0	90		2	DNA - genus comparison only	22	0	0	0	0	0	0
+H-044	Thuricola sp.	SRR36166453_25400	2016	2364	-	16	H-44	1	71		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-045	Thuricola sp.	SRR36166453_25400	2459	2696	-	11	H-45	0			3	DNA - no eligible join	0	0	0	0	0	0	0
+H-046	Thuricola sp.	SRR36166453_26047	0	236	+	11	H-46	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-047	Thuricola sp.	SRR36166453_26767	106	340	+	11	H-47	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-048	Thuricola sp.	SRR36166453_27557	213	430	+	10	H-48	0	14		1	DNA - no eligible join	0	0	0	0	0	0	0
+H-049	Thuricola sp.	SRR36166453_28113	180	415	-	11	H-49	1	100		1	DNA - no eligible join	0	0	0	0	0	0	0
+H-050	Thuricola sp.	SRR36166453_28129	82	929	-	39	H-50	0	7	1	1	DNA - genus comparison only	19	0	0	0	0	0	0
+H-051	Thuricola sp.	SRR36166453_2977	6190	6514	+	15	H-51	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-052	Thuricola sp.	SRR36166453_2977	6537	6929	+	18	H-52	0	49	99	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-053	Thuricola sp.	SRR36166453_30077	1303	1545	-	11	H-53	1			3	DNA - no eligible join	0	0	0	0	0	0	0
+H-054	Thuricola sp.	SRR36166453_30121	726	1071	-	16	H-54	1	68		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-055	Thuricola sp.	SRR36166453_30384	5	304	+	14	H-55	1	97		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-056	Thuricola sp.	SRR36166453_30434	226	466	+	11	H-56	0	39	76	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-057	Thuricola sp.	SRR36166453_30434	661	1072	+	19	H-57	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-058	Thuricola sp.	SRR36166453_3046	2466	2704	-	11	H-58	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-059	Thuricola sp.	SRR36166453_3046	2725	3205	-	22	H-59	0	6	8	1	DNA - genus comparison only	2	0	0	0	0	0	0
+H-060	Thuricola sp.	SRR36166453_30976	13	402	-	18	H-60	1	20	16	4	DNA - no eligible join	0	0	0	0	0	0	0
+H-061	Thuricola sp.	SRR36166453_30976	425	639	-	10	H-61	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-062	Thuricola sp.	SRR36166453_30976	650	1322	-	31	H-62	0			1	DNA - genus comparison only	11	0	0	0	0	0	0
+H-063	Thuricola sp.	SRR36166453_30977	7	414	-	19	H-63	1		81	2	DNA - no eligible join	0	0	0	0	0	0	0
+H-064	Thuricola sp.	SRR36166453_31056	9	235	-	10	H-64	0		54	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-065	Thuricola sp.	SRR36166453_31056	387	645	-	12	H-65	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-066	Thuricola sp.	SRR36166453_31056	876	1240	-	17	H-66	0	54		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-067	Thuricola sp.	SRR36166453_3144	742	1197	+	21	H-67	0	73		1	DNA - genus comparison only	1	0	0	0	0	0	0
+H-068	Thuricola sp.	SRR36166453_32072	151	538	-	18	H-68	0	13		4	DNA - no eligible join	0	0	0	0	0	0	0
+H-069	Thuricola sp.	SRR36166453_32080	349	569	-	10	H-69	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-070	Thuricola sp.	SRR36166453_32080	570	875	-	14	H-70	0	47	20	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-071	Thuricola sp.	SRR36166453_32098	5	242	+	11	H-71	1			2	DNA - no eligible join	0	0	0	0	0	0	0
+H-072	Thuricola sp.	SRR36166453_32100	137	461	+	15	H-72	1	59		2	DNA - no eligible join	0	0	0	0	0	0	0
+H-073	Thuricola sp.	SRR36166453_33280	1495	1979	-	22	H-73	1	25	12	1	DNA - genus comparison only	2	0	0	0	0	0	0
+H-074	Thuricola sp.	SRR36166453_33932	49	436	+	18	H-74	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-075	Thuricola sp.	SRR36166453_33932	442	861	+	19	H-75	0	48	42	2	DNA - no eligible join	0	0	0	0	0	0	0
+H-076	Thuricola sp.	SRR36166453_3447	4	999	+	46	H-76	1	56	36	3	DNA - genus comparison only	26	0	0	0	0	0	0
+H-077	Thuricola sp.	SRR36166453_36762	112	400	+	13	H-77	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-078	Thuricola sp.	SRR36166453_36762	509	766	+	12	H-78	1		29	1	DNA - no eligible join	0	0	0	0	0	0	0
+H-079	Thuricola sp.	SRR36166453_36762	789	1003	+	10	H-79	1	33		1	DNA - no eligible join	0	0	0	0	0	0	0
+H-080	Thuricola sp.	SRR36166453_36769	483	740	+	12	H-80	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-081	Thuricola sp.	SRR36166453_36858	20	255	-	11	H-81	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-082	Thuricola sp.	SRR36166453_36929	214	450	-	11	H-82	0	63	82	1	DNA - no eligible join	0	0	0	0	0	0	0
+H-083	Thuricola sp.	SRR36166453_3764	16	515	-	23	H-83	0			0	DNA - genus comparison only	3	0	0	0	0	0	0
+H-084	Thuricola sp.	SRR36166453_3764	515	837	-	15	H-84	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-085	Thuricola sp.	SRR36166453_3764	854	1782	-	43	H-85	0	28	17	3	DNA - genus comparison only	23	0	0	0	0	0	0
+H-086	Thuricola sp.	SRR36166453_37966	723	1415	-	32	H-86	0			4	DNA - genus comparison only	12	0	0	0	0	0	0
+H-087	Thuricola sp.	SRR36166453_39335	363	1119	-	35	H-87	1	12	26	2	DNA - genus comparison only	15	0	0	0	0	0	0
+H-088	Thuricola sp.	SRR36166453_39335	1176	1391	-	10	H-88	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-089	Thuricola sp.	SRR36166453_40125	9	290	-	13	H-89	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-090	Thuricola sp.	SRR36166453_4064	18	233	-	10	H-90	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-091	Thuricola sp.	SRR36166453_4137	4741	5129	+	18	H-91	0	15	10	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-092	Thuricola sp.	SRR36166453_41492	407	688	+	13	H-92	0	65		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-093	Thuricola sp.	SRR36166453_417	2205	2419	-	10	H-93	1	77		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-094	Thuricola sp.	SRR36166453_43130	226	573	-	16	H-94	1	46	21	1	DNA - no eligible join	0	0	0	0	0	0	0
+H-095	Thuricola sp.	SRR36166453_43545	7	222	-	10	H-95	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-096	Thuricola sp.	SRR36166453_44296	15	493	+	22	H-96	0	53	11	2	DNA - genus comparison only	2	0	0	0	0	0	0
+H-097	Thuricola sp.	SRR36166453_44749	871	1475	-	28	H-97	0	30		0	DNA - genus comparison only	8	0	0	0	0	0	0
+H-098	Thuricola sp.	SRR36166453_49027	1	259	+	12	H-98	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-099	Thuricola sp.	SRR36166453_51535	251	742	-	23	H-99	0			1	DNA - genus comparison only	3	0	0	0	0	0	0
+H-100	Thuricola sp.	SRR36166453_51972	18	364	+	16	H-100	0	36		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-101	Thuricola sp.	SRR36166453_56158	590	831	-	11	H-101	1	88		1	DNA - no eligible join	0	0	0	0	0	0	0
+H-102	Thuricola sp.	SRR36166453_56165	1	451	-	21	H-102	0	18	65	1	DNA - genus comparison only	1	0	0	0	0	0	0
+H-103	Thuricola sp.	SRR36166453_566	7133	7562	+	20	H-103	1	92		2	DNA - no eligible join	0	0	0	0	0	0	0
+H-104	Thuricola sp.	SRR36166453_57703	1834	2178	-	16	H-104	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-105	Thuricola sp.	SRR36166453_57703	2517	2755	-	11	H-105	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-106	Thuricola sp.	SRR36166453_58176	19	342	+	15	H-106	1	52		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-107	Thuricola sp.	SRR36166453_5946	574	875	-	14	H-107	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-108	Thuricola sp.	SRR36166453_6054	12700	13826	-	52	H-108	0	29	19	5	DNA - genus comparison only	32	0	0	0	0	0	0
+H-109	Thuricola sp.	SRR36166453_60998	4	265	+	12	H-109	1	32	50	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-110	Thuricola sp.	SRR36166453_61653	28	351	+	15	H-110	1	96		1	DNA - no eligible join	0	0	0	0	0	0	0
+H-111	Thuricola sp.	SRR36166453_61835	9	341	+	15	H-111	0	27		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-112	Thuricola sp.	SRR36166453_63875	145	426	+	13	H-112	0	55		1	DNA - no eligible join	0	0	0	0	0	0	0
+H-113	Thuricola sp.	SRR36166453_644	2067	2483	-	19	H-113	1	89	47	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-114	Thuricola sp.	SRR36166453_64565	188	400	-	10	H-114	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-115	Thuricola sp.	SRR36166453_64952	2	324	+	15	H-115	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-116	Thuricola sp.	SRR36166453_66715	95	321	+	10	H-116	0	85	2	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-117	Thuricola sp.	SRR36166453_67631	1	1132	+	52	H-117	1			4	DNA - genus comparison only	32	0	0	0	0	0	0
+H-118	Thuricola sp.	SRR36166453_67631	1136	1438	+	14	H-118	0	11	24	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-119	Thuricola sp.	SRR36166453_71433	6	372	-	17	H-119	0	69		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-120	Thuricola sp.	SRR36166453_7225	94	363	+	12	H-120	1	41	41	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-121	Thuricola sp.	SRR36166453_72301	13	293	-	13	H-121	0	66		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-122	Thuricola sp.	SRR36166453_7319	901	1160	-	12	H-122	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-123	Thuricola sp.	SRR36166453_73640	113	394	+	13	H-123	0			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-124	Thuricola sp.	SRR36166453_75943	7	222	+	10	H-124	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-125	Thuricola sp.	SRR36166453_7606	4	304	-	14	H-125	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-126	Thuricola sp.	SRR36166453_76112	3	368	+	17	H-126	0	43	60	1	DNA - no eligible join	0	0	0	0	0	0	0
+H-127	Thuricola sp.	SRR36166453_76902	168	384	-	10	H-127	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-128	Thuricola sp.	SRR36166453_78267	5	238	+	11	H-128	1			0	DNA - no eligible join	0	0	0	0	0	0	0
+H-129	Thuricola sp.	SRR36166453_787	8	246	+	11	H-129	0	34		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-130	Thuricola sp.	SRR36166453_8049	13	278	+	12	H-130	1	22	25	0	DNA - no eligible join	0	0	0	0	0	0	0
+H-131	Thuricola sp.	SRR36166453_82842	12	249	-	11	H-131	0	84		0	DNA - no eligible join	0	0	0	0	0	0	0
+H-132	Thuricola sp.	SRR36166453_8472	4249	4488	-	11	H-132	1	16	6	2	DNA - no eligible join	0	0	0	0	0	0	0
+H-133	Thuricola sp.	SRR36166453_8472	4511	4790	-	13	H-133	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-134	Thuricola sp.	SRR36166453_88616	192	447	-	12	H-134	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-135	Thuricola sp.	SRR36166453_8970	730	1033	-	14	H-135	0			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-136	Thuricola sp.	SRR36166453_8970	1142	1444	-	14	H-136	0	3	7	1	DNA - no eligible join	0	0	0	0	0	0	0
+H-137	Thuricola sp.	SRR36166453_9082	23	627	-	28	H-137	1	91		1	DNA - genus comparison only	8	0	0	0	0	0	0
+H-138	Thuricola sp.	SRR36166453_96335	9	267	-	12	H-138	1			1	DNA - no eligible join	0	0	0	0	0	0	0
+H-139	Thuricola sp.	SRR36166453_96716	0	304	+	14	H-139	1	70		1	DNA - no eligible join	0	0	0	0	0	0	0
+B-000	Zoothamnium sp. 2	SRR12599218_1144122	13	331	-	14	B-0	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-001	Zoothamnium sp. 2	SRR12599218_129242	1	654	+	28	B-1	1			NA	DNA - genus comparison only	8	0	0	0	0	0	0
+B-002	Zoothamnium sp. 2	SRR12599218_169864	188	433	+	11	B-2	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-003	Zoothamnium sp. 2	SRR12599218_182968	34	350	+	14	B-3	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-004	Zoothamnium sp. 2	SRR12599218_182968	407	698	+	13	B-4	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-005	Zoothamnium sp. 2	SRR12599218_182968	710	1147	+	19	B-5	1	97	27	NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-006	Zoothamnium sp. 2	SRR12599218_183150	81	703	-	27	B-6	1			NA	DNA - genus comparison only	7	0	0	0	0	0	0
+B-007	Zoothamnium sp. 2	SRR12599218_183946	19	442	-	18	B-7	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-008	Zoothamnium sp. 2	SRR12599218_187175	0	774	-	34	B-8	0	27		NA	DNA - genus comparison only	14	0	0	0	0	0	0
+B-009	Zoothamnium sp. 2	SRR12599218_187175	777	1047	-	12	B-9	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-010	Zoothamnium sp. 2	SRR12599218_187833	17	244	+	10	B-10	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-011	Zoothamnium sp. 2	SRR12599218_187833	286	580	+	13	B-11	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-012	Zoothamnium sp. 2	SRR12599218_187833	589	1066	+	21	B-12	0	5	7	NA	DNA - genus comparison only	1	0	0	0	0	0	0
+B-013	Zoothamnium sp. 2	SRR12599218_195002	8	400	+	17	B-13	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-014	Zoothamnium sp. 2	SRR12599218_206521	74	308	-	10	B-14	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-015	Zoothamnium sp. 2	SRR12599218_221039	96	364	+	11	B-15	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-016	Zoothamnium sp. 2	SRR12599218_224222	54	734	-	29	B-16	1			NA	DNA - genus comparison only	9	0	0	0	0	0	0
+B-017	Zoothamnium sp. 2	SRR12599218_229491	4	1033	-	45	B-17	1			NA	DNA - genus comparison only	25	0	0	0	0	0	0
+B-018	Zoothamnium sp. 2	SRR12599218_365668	179	467	+	12	B-18	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-019	Zoothamnium sp. 2	SRR12599218_373774	113	387	-	12	B-19	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-020	Zoothamnium sp. 2	SRR12599218_379777	3	429	+	18	B-20	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-021	Zoothamnium sp. 2	SRR12599218_379777	453	749	+	13	B-21	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-022	Zoothamnium sp. 2	SRR12599218_385352	609	858	-	11	B-22	1		65	NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-023	Zoothamnium sp. 2	SRR12599218_392905	69	299	+	10	B-23	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-024	Zoothamnium sp. 2	SRR12599218_399377	8	257	+	11	B-24	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-025	Zoothamnium sp. 2	SRR12599218_399377	280	779	+	22	B-25	0	7		NA	DNA - genus comparison only	2	0	0	0	0	0	0
+B-026	Zoothamnium sp. 2	SRR12599218_399377	882	1199	+	14	B-26	0		53	NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-027	Zoothamnium sp. 2	SRR12599218_409093	16	548	-	24	B-27	1	1	86	NA	DNA - genus comparison only	4	0	0	0	0	0	0
+B-028	Zoothamnium sp. 2	SRR12599218_414882	10	381	+	16	B-28	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-029	Zoothamnium sp. 2	SRR12599218_422744	0	254	+	11	B-29	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-030	Zoothamnium sp. 2	SRR12599218_427697	1	298	+	13	B-30	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-031	Zoothamnium sp. 2	SRR12599218_438205	3	256	-	11	B-31	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-032	Zoothamnium sp. 2	SRR12599218_5090	14	413	+	17	B-32	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-033	Zoothamnium sp. 2	SRR12599218_523696	7	282	+	12	B-33	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-034	Zoothamnium sp. 2	SRR12599218_523696	285	687	+	18	B-34	0	99		NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-035	Zoothamnium sp. 2	SRR12599218_536382	8	260	-	11	B-35	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-036	Zoothamnium sp. 2	SRR12599218_537833	1253	1505	+	11	B-36	1	62		NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-037	Zoothamnium sp. 2	SRR12599218_589654	147	437	+	13	B-37	0	83		NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-038	Zoothamnium sp. 2	SRR12599218_605795	170	590	+	18	B-38	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-039	Zoothamnium sp. 2	SRR12599218_611087	18	265	-	11	B-39	0	49		NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-040	Zoothamnium sp. 2	SRR12599218_611087	270	747	-	21	B-40	1		17	NA	DNA - genus comparison only	1	0	0	0	0	0	0
+B-041	Zoothamnium sp. 2	SRR12599218_644526	21	389	+	16	B-41	1	86		NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-042	Zoothamnium sp. 2	SRR12599218_680304	49	272	+	10	B-42	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-043	Zoothamnium sp. 2	SRR12599218_82228	14	267	+	11	B-43	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-044	Zoothamnium sp. 2	SRR12599218_827313	1	364	+	16	B-44	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+B-045	Zoothamnium sp. 2	SRR12599218_926536	65	483	-	19	B-45	0	3	5	NA	DNA - no eligible join	0	0	0	0	0	0	0
+V-000	Vaginicola sp.	SRR12599219_14547	425	685	+	12	V-0	0	16		NA	DNA only - no matched RNA located	0	0	0	0	0	0	0
+V-001	Vaginicola sp.	SRR12599219_306840	1	307	+	14	V-1	1	11		NA	DNA only - no matched RNA located	0	0	0	0	0	0	0
+V-002	Vaginicola sp.	SRR12599219_38719	170	739	-	25	V-2	1	21	93	NA	DNA only - no matched RNA located	5	0	0	0	0	0	0
+V-003	Vaginicola sp.	SRR12599219_7839	937	1284	-	16	V-3	0	18		NA	DNA only - no matched RNA located	0	0	0	0	0	0	0
+L-000	Platycola decumbens	SRR36166456_13023	1642	2058	-	19	L-0	0	1	91	NA	DNA only - no matched RNA located	0	0	0	0	0	0	0
+L-001	Platycola decumbens	SRR36166456_13634	35	784	-	34	L-1	0	2	15	NA	DNA only - no matched RNA located	14	0	0	0	0	0	0
+L-002	Platycola decumbens	SRR36166456_2233	3	263	-	11	L-2	0			NA	DNA only - no matched RNA located	0	0	0	0	0	0	0
+L-003	Platycola decumbens	SRR36166456_2871	758	1043	+	13	L-3	1	6		NA	DNA only - no matched RNA located	0	0	0	0	0	0	0
+L-004	Platycola decumbens	SRR36166456_3883	536	1064	+	23	L-4	1	3		NA	DNA only - no matched RNA located	3	0	0	0	0	0	0
+L-005	Platycola decumbens	SRR36166456_48719	4	232	+	10	L-5	0			NA	DNA only - no matched RNA located	0	0	0	0	0	0	0
+L-006	Platycola decumbens	SRR36166456_5039	3912	4246	+	15	L-6	0	5	99	NA	DNA only - no matched RNA located	0	0	0	0	0	0	0
+X-000	Vorticella sp.	SRR23937121_108455	100	327	+	10	X-0	0	93		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-001	Vorticella sp.	SRR23937121_112418	140	360	+	10	X-1	0	31		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-002	Vorticella sp.	SRR23937121_112418	361	697	+	15	X-2	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-003	Vorticella sp.	SRR23937121_113800	20	478	-	20	X-3	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-004	Vorticella sp.	SRR23937121_116132	504	1035	+	24	X-4	1	67	18	NA	DNA - genus comparison only	4	0	0	0	0	0	0
+X-005	Vorticella sp.	SRR23937121_116132	1163	1403	+	11	X-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-006	Vorticella sp.	SRR23937121_116132	1435	1696	+	12	X-6	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-007	Vorticella sp.	SRR23937121_11633	7131	7556	-	19	X-7	0	84		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-008	Vorticella sp.	SRR23937121_1284	1	502	+	22	X-8	1	94		NA	DNA - genus comparison only	2	0	0	0	0	0	0
+X-009	Vorticella sp.	SRR23937121_14643	1821	2187	+	17	X-9	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-010	Vorticella sp.	SRR23937121_151910	427	1189	+	34	X-10	1	26	4	NA	DNA - genus comparison only	14	0	0	0	0	0	0
+X-011	Vorticella sp.	SRR23937121_151910	1394	1756	+	16	X-11	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-012	Vorticella sp.	SRR23937121_163408	3240	3464	+	10	X-12	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-013	Vorticella sp.	SRR23937121_163408	3940	4196	+	11	X-13	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-014	Vorticella sp.	SRR23937121_179370	1038	1265	-	10	X-14	0	96	74	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-015	Vorticella sp.	SRR23937121_182	158	1754	-	70	X-15	0			NA	DNA - genus comparison only	50	0	0	0	0	0	0
+X-016	Vorticella sp.	SRR23937121_182195	3269	3557	+	13	X-16	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-017	Vorticella sp.	SRR23937121_182195	3674	3893	+	10	X-17	1	24		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-018	Vorticella sp.	SRR23937121_183226	101	1243	-	50	X-18	0			NA	DNA - genus comparison only	30	0	0	0	0	0	0
+X-019	Vorticella sp.	SRR23937121_183226	1255	1758	-	22	X-19	0			NA	DNA - genus comparison only	2	0	0	0	0	0	0
+X-020	Vorticella sp.	SRR23937121_183519	1071	1581	-	23	X-20	0	23	30	NA	DNA - genus comparison only	3	0	0	0	0	0	0
+X-021	Vorticella sp.	SRR23937121_183519	1588	1818	-	10	X-21	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-022	Vorticella sp.	SRR23937121_183708	345	566	-	10	X-22	0	12	40	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-023	Vorticella sp.	SRR23937121_183708	574	858	-	13	X-23	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-024	Vorticella sp.	SRR23937121_18402	1121	1700	-	26	X-24	0			NA	DNA - genus comparison only	6	0	0	0	0	0	0
+X-025	Vorticella sp.	SRR23937121_18402	1705	2408	-	32	X-25	0	9	25	NA	DNA - genus comparison only	12	0	0	0	0	0	0
+X-026	Vorticella sp.	SRR23937121_18988	1505	1773	-	12	X-26	0	50	13	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-027	Vorticella sp.	SRR23937121_192079	1542	2097	+	25	X-27	0	44	23	NA	DNA - genus comparison only	5	0	0	0	0	0	0
+X-028	Vorticella sp.	SRR23937121_192079	2369	2820	+	20	X-28	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-029	Vorticella sp.	SRR23937121_194517	2905	3834	+	41	X-29	0			NA	DNA - genus comparison only	21	0	0	0	0	0	0
+X-030	Vorticella sp.	SRR23937121_198396	1191	1420	-	10	X-30	0	56		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-031	Vorticella sp.	SRR23937121_2	5	395	-	17	X-31	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-032	Vorticella sp.	SRR23937121_200276	598	1269	-	30	X-32	1			NA	DNA - genus comparison only	10	0	0	0	0	0	0
+X-033	Vorticella sp.	SRR23937121_200276	1294	1664	-	17	X-33	1	3	14	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-034	Vorticella sp.	SRR23937121_200276	1671	1943	-	12	X-34	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-035	Vorticella sp.	SRR23937121_205450	121	450	-	15	X-35	0		5	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-036	Vorticella sp.	SRR23937121_205450	474	828	-	16	X-36	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-037	Vorticella sp.	SRR23937121_205450	1321	1782	-	21	X-37	0			NA	DNA - genus comparison only	1	0	0	0	0	0	0
+X-038	Vorticella sp.	SRR23937121_205450	1787	2266	-	22	X-38	0	20		NA	DNA - genus comparison only	2	0	0	0	0	0	0
+X-039	Vorticella sp.	SRR23937121_205450	4143	4432	+	13	X-39	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-040	Vorticella sp.	SRR23937121_207007	1408	1677	+	12	X-40	0		48	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-041	Vorticella sp.	SRR23937121_207007	1698	2255	+	25	X-41	0	38		NA	DNA - genus comparison only	5	0	0	0	0	0	0
+X-042	Vorticella sp.	SRR23937121_211925	297	882	+	26	X-42	0			NA	DNA - genus comparison only	6	0	0	0	0	0	0
+X-043	Vorticella sp.	SRR23937121_213902	208	771	+	25	X-43	0			NA	DNA - genus comparison only	5	0	0	0	0	0	0
+X-044	Vorticella sp.	SRR23937121_224078	1450	1962	+	23	X-44	0	21	17	NA	DNA - genus comparison only	3	0	0	0	0	0	0
+X-045	Vorticella sp.	SRR23937121_224096	179	684	+	23	X-45	1	33	11	NA	DNA - genus comparison only	3	0	0	0	0	0	0
+X-046	Vorticella sp.	SRR23937121_226742	627	1111	-	22	X-46	0			NA	DNA - genus comparison only	2	0	0	0	0	0	0
+X-047	Vorticella sp.	SRR23937121_226742	1116	1400	-	13	X-47	1	36	24	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-048	Vorticella sp.	SRR23937121_226742	1401	1826	-	19	X-48	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-049	Vorticella sp.	SRR23937121_227702	115	357	+	11	X-49	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-050	Vorticella sp.	SRR23937121_227702	361	1078	+	32	X-50	0	53		NA	DNA - genus comparison only	12	0	0	0	0	0	0
+X-051	Vorticella sp.	SRR23937121_227702	1078	1345	+	12	X-51	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-052	Vorticella sp.	SRR23937121_227702	1350	1570	+	10	X-52	0		32	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-053	Vorticella sp.	SRR23937121_228522	376	734	+	16	X-53	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-054	Vorticella sp.	SRR23937121_228522	738	982	+	11	X-54	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-055	Vorticella sp.	SRR23937121_230716	1083	1463	-	17	X-55	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-056	Vorticella sp.	SRR23937121_230716	1555	2205	-	29	X-56	0	13	26	NA	DNA - genus comparison only	9	0	0	0	0	0	0
+X-057	Vorticella sp.	SRR23937121_232610	192	568	-	17	X-57	0	49	63	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-058	Vorticella sp.	SRR23937121_232884	151	1414	+	56	X-58	0			NA	DNA - genus comparison only	36	0	0	0	0	0	0
+X-059	Vorticella sp.	SRR23937121_233501	243	936	-	31	X-59	0	40	38	NA	DNA - genus comparison only	11	0	0	0	0	0	0
+X-060	Vorticella sp.	SRR23937121_237076	1737	1967	-	10	X-60	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-061	Vorticella sp.	SRR23937121_237793	2695	2923	+	10	X-61	1	41	65	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-062	Vorticella sp.	SRR23937121_242911	257	502	-	11	X-62	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-063	Vorticella sp.	SRR23937121_244488	1	686	-	30	X-63	0	42		NA	DNA - genus comparison only	10	0	0	0	0	0	0
+X-064	Vorticella sp.	SRR23937121_244488	691	911	-	10	X-64	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-065	Vorticella sp.	SRR23937121_244488	925	1144	-	10	X-65	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-066	Vorticella sp.	SRR23937121_245021	212	477	-	12	X-66	0	4	10	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-067	Vorticella sp.	SRR23937121_245613	7	496	-	22	X-67	0			NA	DNA - genus comparison only	2	0	0	0	0	0	0
+X-068	Vorticella sp.	SRR23937121_247817	44	1733	-	74	X-68	0	34	60	NA	DNA - genus comparison only	54	0	0	0	0	0	0
+X-069	Vorticella sp.	SRR23937121_247946	606	950	-	15	X-69	1		68	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-070	Vorticella sp.	SRR23937121_247946	1085	1305	-	10	X-70	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-071	Vorticella sp.	SRR23937121_247946	1308	1718	-	18	X-71	1	52		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-072	Vorticella sp.	SRR23937121_254820	210	431	-	10	X-72	0	91		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-073	Vorticella sp.	SRR23937121_259389	396	627	-	10	X-73	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-074	Vorticella sp.	SRR23937121_259389	631	857	-	10	X-74	0	10	88	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-075	Vorticella sp.	SRR23937121_260946	15	260	+	11	X-75	0		47	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-076	Vorticella sp.	SRR23937121_262114	149	1102	+	42	X-76	0			NA	DNA - genus comparison only	22	0	0	0	0	0	0
+X-077	Vorticella sp.	SRR23937121_262114	1282	1697	+	18	X-77	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-078	Vorticella sp.	SRR23937121_262324	73	1100	+	45	X-78	0			NA	DNA - genus comparison only	25	0	0	0	0	0	0
+X-079	Vorticella sp.	SRR23937121_262560	91	665	-	25	X-79	0			NA	DNA - genus comparison only	5	0	0	0	0	0	0
+X-080	Vorticella sp.	SRR23937121_264296	524	1099	-	26	X-80	0			NA	DNA - genus comparison only	6	0	0	0	0	0	0
+X-081	Vorticella sp.	SRR23937121_264296	1104	1500	-	18	X-81	0	6	2	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-082	Vorticella sp.	SRR23937121_265030	276	631	+	16	X-82	0	45	62	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-083	Vorticella sp.	SRR23937121_265380	14	286	-	12	X-83	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-084	Vorticella sp.	SRR23937121_270579	215	499	-	13	X-84	1	25	1	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-085	Vorticella sp.	SRR23937121_270579	501	830	-	15	X-85	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-086	Vorticella sp.	SRR23937121_270856	10	306	-	13	X-79	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-087	Vorticella sp.	SRR23937121_270994	705	1026	-	14	X-87	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-088	Vorticella sp.	SRR23937121_271661	501	1112	-	27	X-88	0			NA	DNA - genus comparison only	7	0	0	0	0	0	0
+X-089	Vorticella sp.	SRR23937121_279009	294	1027	+	32	X-89	0			NA	DNA - genus comparison only	12	0	0	0	0	0	0
+X-090	Vorticella sp.	SRR23937121_281794	124	370	-	11	X-90	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-091	Vorticella sp.	SRR23937121_286334	258	847	-	26	X-91	1			NA	DNA - genus comparison only	6	0	0	0	0	0	0
+X-092	Vorticella sp.	SRR23937121_286334	853	1091	-	11	X-92	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-093	Vorticella sp.	SRR23937121_291228	7	235	-	10	X-93	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-094	Vorticella sp.	SRR23937121_291228	240	463	-	10	X-94	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-095	Vorticella sp.	SRR23937121_291573	18	313	-	13	X-79	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-096	Vorticella sp.	SRR23937121_295082	105	418	+	14	X-96	0	18	15	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-097	Vorticella sp.	SRR23937121_304290	57	714	+	29	X-97	0			NA	DNA - genus comparison only	9	0	0	0	0	0	0
+X-098	Vorticella sp.	SRR23937121_305233	9	228	+	10	X-98	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-099	Vorticella sp.	SRR23937121_305233	231	535	+	14	X-99	0	27		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-100	Vorticella sp.	SRR23937121_305233	670	884	+	10	X-100	1		33	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-101	Vorticella sp.	SRR23937121_306942	35	1037	-	44	X-79	0	43		NA	DNA - genus comparison only	24	0	0	0	0	0	0
+X-102	Vorticella sp.	SRR23937121_30778	714	1221	+	23	X-102	0	47		NA	DNA - genus comparison only	3	0	0	0	0	0	0
+X-103	Vorticella sp.	SRR23937121_310943	231	497	-	12	X-103	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-104	Vorticella sp.	SRR23937121_310943	632	985	-	15	X-104	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-105	Vorticella sp.	SRR23937121_310943	998	1421	-	19	X-105	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-106	Vorticella sp.	SRR23937121_310943	1425	1801	-	17	X-106	0	11	22	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-107	Vorticella sp.	SRR23937121_331868	359	1206	-	37	X-107	0			NA	DNA - genus comparison only	17	0	0	0	0	0	0
+X-108	Vorticella sp.	SRR23937121_345019	2	221	-	10	X-108	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-109	Vorticella sp.	SRR23937121_356029	141	664	+	23	X-109	1			NA	DNA - genus comparison only	3	0	0	0	0	0	0
+X-110	Vorticella sp.	SRR23937121_356029	689	1170	+	21	X-110	0			NA	DNA - genus comparison only	1	0	0	0	0	0	0
+X-111	Vorticella sp.	SRR23937121_367346	116	559	+	20	X-111	0	16	21	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-112	Vorticella sp.	SRR23937121_376848	100	361	+	12	X-112	1	35	20	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-113	Vorticella sp.	SRR23937121_382351	67	1709	-	72	X-113	0			NA	DNA - genus comparison only	52	0	0	0	0	0	0
+X-114	Vorticella sp.	SRR23937121_387831	263	514	+	11	X-114	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-115	Vorticella sp.	SRR23937121_388851	8	235	-	10	X-115	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-116	Vorticella sp.	SRR23937121_405255	73	414	-	15	X-116	0	92		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-117	Vorticella sp.	SRR23937121_405381	17	333	+	14	X-117	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-118	Vorticella sp.	SRR23937121_415730	150	813	-	29	X-118	0			NA	DNA - genus comparison only	9	0	0	0	0	0	0
+X-119	Vorticella sp.	SRR23937121_436484	20	402	+	17	X-119	0	48	100	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-120	Vorticella sp.	SRR23937121_452417	194	564	+	17	X-120	1	32		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-121	Vorticella sp.	SRR23937121_452417	568	812	+	11	X-121	1		31	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-122	Vorticella sp.	SRR23937121_475074	14	446	-	19	X-122	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-123	Vorticella sp.	SRR23937121_487846	75	772	-	31	X-123	0	79		NA	DNA - genus comparison only	11	0	0	0	0	0	0
+X-124	Vorticella sp.	SRR23937121_511297	247	503	+	11	X-124	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-125	Vorticella sp.	SRR23937121_528898	17	237	+	10	X-96	1	74		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-126	Vorticella sp.	SRR23937121_528898	242	471	+	10	X-93	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-127	Vorticella sp.	SRR23937121_537765	17	375	-	16	X-127	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-128	Vorticella sp.	SRR23937121_549769	14	235	-	10	X-128	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-129	Vorticella sp.	SRR23937121_557339	201	454	+	11	X-129	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-130	Vorticella sp.	SRR23937121_560372	1034	1283	+	11	X-130	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-131	Vorticella sp.	SRR23937121_57906	292	652	+	16	X-131	0	54		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-132	Vorticella sp.	SRR23937121_57906	657	1107	+	20	X-132	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-133	Vorticella sp.	SRR23937121_5897	356	605	-	11	X-133	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-134	Vorticella sp.	SRR23937121_5897	1047	1427	-	17	X-134	1	22	46	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-135	Vorticella sp.	SRR23937121_59308	2307	2679	-	17	X-135	0		53	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-136	Vorticella sp.	SRR23937121_61054	10	431	-	18	X-136	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-137	Vorticella sp.	SRR23937121_61149	920	1296	-	17	X-137	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-138	Vorticella sp.	SRR23937121_61149	1476	1784	-	14	X-138	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-139	Vorticella sp.	SRR23937121_61149	1803	2178	-	17	X-139	0	2	16	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-140	Vorticella sp.	SRR23937121_613622	10	307	-	13	X-140	0		28	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-141	Vorticella sp.	SRR23937121_6587	2391	2775	-	17	X-141	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-142	Vorticella sp.	SRR23937121_6587	2954	3349	-	18	X-142	0	7	6	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-143	Vorticella sp.	SRR23937121_67461	1005	1230	+	10	X-143	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-144	Vorticella sp.	SRR23937121_67461	1593	1814	+	10	X-144	0	14	3	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-145	Vorticella sp.	SRR23937121_67508	544	851	-	14	X-145	0	89	35	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-146	Vorticella sp.	SRR23937121_677739	276	618	+	15	X-146	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-147	Vorticella sp.	SRR23937121_68815	313	690	+	17	X-147	0		44	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-148	Vorticella sp.	SRR23937121_68815	749	1190	+	20	X-148	0	15		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-149	Vorticella sp.	SRR23937121_692108	122	350	+	10	X-149	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-150	Vorticella sp.	SRR23937121_72052	2809	3078	-	12	X-150	0		64	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-151	Vorticella sp.	SRR23937121_73592	670	942	-	12	X-151	1	73		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-152	Vorticella sp.	SRR23937121_73598	76	1103	-	46	X-152	0			NA	DNA - genus comparison only	26	0	0	0	0	0	0
+X-153	Vorticella sp.	SRR23937121_73598	1108	1370	-	12	X-153	1	8	19	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-154	Vorticella sp.	SRR23937121_737774	0	229	-	10	X-79	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-155	Vorticella sp.	SRR23937121_739575	18	406	+	17	X-79	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-156	Vorticella sp.	SRR23937121_7419	546	851	+	14	X-156	0	29	9	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-157	Vorticella sp.	SRR23937121_75009	2578	2947	+	17	X-157	0	81		NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-158	Vorticella sp.	SRR23937121_767871	23	277	+	11	X-158	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-159	Vorticella sp.	SRR23937121_770224	13	240	-	10	X-79	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-160	Vorticella sp.	SRR23937121_770225	10	397	-	17	X-79	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-161	Vorticella sp.	SRR23937121_79503	197	674	-	21	X-161	0			NA	DNA - genus comparison only	1	0	0	0	0	0	0
+X-162	Vorticella sp.	SRR23937121_833559	128	398	-	12	X-162	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-163	Vorticella sp.	SRR23937121_844108	3	234	+	10	X-79	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-164	Vorticella sp.	SRR23937121_862895	2	233	+	10	X-79	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-165	Vorticella sp.	SRR23937121_87229	739	988	+	11	X-165	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-166	Vorticella sp.	SRR23937121_889586	10	284	-	12	X-79	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-167	Vorticella sp.	SRR23937121_92	2607	2919	-	14	X-167	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-168	Vorticella sp.	SRR23937121_95130	71	510	+	20	X-168	0	1	36	NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-169	Vorticella sp.	SRR23937121_95130	782	1187	+	18	X-169	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+X-170	Vorticella sp.	SRR23937121_95130	1198	1414	+	10	X-170	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-000	Vorticella sp.	SRR36166452_1046	775	1059	-	13	Y-0	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-001	Vorticella sp.	SRR36166452_105363	11	254	+	11	Y-1	0	7	11	NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-002	Vorticella sp.	SRR36166452_10789	143	496	+	16	Y-2	1	42	58	NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-003	Vorticella sp.	SRR36166452_14420	1159	1494	+	15	Y-3	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-004	Vorticella sp.	SRR36166452_14420	1498	1860	+	16	Y-4	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-005	Vorticella sp.	SRR36166452_1466	151	520	-	17	Y-5	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-006	Vorticella sp.	SRR36166452_1797	1	352	+	16	Y-6	0	6	15	NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-007	Vorticella sp.	SRR36166452_18092	753	1001	+	11	Y-7	1	57	72	NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-008	Vorticella sp.	SRR36166452_18502	1116	1438	+	15	Y-8	1	59		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-009	Vorticella sp.	SRR36166452_20156	0	288	-	13	Y-9	0	73		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-010	Vorticella sp.	SRR36166452_21794	225	628	+	18	Y-10	0	15		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-011	Vorticella sp.	SRR36166452_23151	1073	1787	+	32	Y-11	0	9	47	NA	DNA - genus comparison only	12	0	0	0	0	0	0
+Y-012	Vorticella sp.	SRR36166452_24875	15	558	-	24	Y-12	0			NA	DNA - genus comparison only	4	0	0	0	0	0	0
+Y-013	Vorticella sp.	SRR36166452_24875	563	945	-	17	Y-13	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-014	Vorticella sp.	SRR36166452_25600	534	840	-	14	Y-14	0	30		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-015	Vorticella sp.	SRR36166452_28869	3	219	-	10	Y-15	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-016	Vorticella sp.	SRR36166452_30799	4	989	+	44	Y-16	1	19		NA	DNA - genus comparison only	24	0	0	0	0	0	0
+Y-017	Vorticella sp.	SRR36166452_3294	91	568	-	22	Y-17	0	3	71	NA	DNA - genus comparison only	2	0	0	0	0	0	0
+Y-018	Vorticella sp.	SRR36166452_33254	573	837	-	12	Y-18	0	12		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-019	Vorticella sp.	SRR36166452_33933	128	508	+	17	Y-19	0	79		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-020	Vorticella sp.	SRR36166452_34987	4	642	+	29	Y-20	1	10	16	NA	DNA - genus comparison only	9	0	0	0	0	0	0
+Y-021	Vorticella sp.	SRR36166452_3512	937	1178	-	11	Y-21	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-022	Vorticella sp.	SRR36166452_36100	4	418	+	19	Y-22	0	48		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-023	Vorticella sp.	SRR36166452_37226	439	883	-	20	Y-23	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-024	Vorticella sp.	SRR36166452_40735	107	352	+	11	Y-24	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-025	Vorticella sp.	SRR36166452_41601	230	447	-	10	Y-25	0	38		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-026	Vorticella sp.	SRR36166452_42338	12	392	+	17	Y-26	0	29		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-027	Vorticella sp.	SRR36166452_42338	419	1379	+	43	Y-27	0			NA	DNA - genus comparison only	23	0	0	0	0	0	0
+Y-028	Vorticella sp.	SRR36166452_43030	18	442	+	19	Y-28	0	82		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-029	Vorticella sp.	SRR36166452_45275	60	288	+	10	Y-29	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-030	Vorticella sp.	SRR36166452_46645	15	303	+	13	Y-30	0	64		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-031	Vorticella sp.	SRR36166452_46951	106	344	+	11	Y-31	0	39		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-032	Vorticella sp.	SRR36166452_4797	3523	3897	-	17	Y-32	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-033	Vorticella sp.	SRR36166452_48604	318	576	-	11	Y-33	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-034	Vorticella sp.	SRR36166452_50451	19	278	-	12	Y-34	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-035	Vorticella sp.	SRR36166452_50451	284	616	-	15	Y-35	1	26		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-036	Vorticella sp.	SRR36166452_51005	208	434	-	10	Y-16	0	83		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-037	Vorticella sp.	SRR36166452_52666	112	337	+	10	Y-37	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-038	Vorticella sp.	SRR36166452_52971	1	266	+	12	Y-38	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-039	Vorticella sp.	SRR36166452_5298	623	1002	-	17	Y-39	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-040	Vorticella sp.	SRR36166452_55469	187	497	-	14	Y-40	0	81	92	NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-041	Vorticella sp.	SRR36166452_56391	4	227	-	10	Y-41	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-042	Vorticella sp.	SRR36166452_56586	177	438	+	12	Y-42	0	28		NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-043	Vorticella sp.	SRR36166452_5687	527	1042	+	23	Y-43	0			NA	DNA - genus comparison only	3	0	0	0	0	0	0
+Y-044	Vorticella sp.	SRR36166452_65019	49	290	+	11	Y-44	1	22	97	NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-045	Vorticella sp.	SRR36166452_66825	13	236	-	10	Y-45	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-046	Vorticella sp.	SRR36166452_68895	17	299	-	13	Y-46	0	18	80	NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-047	Vorticella sp.	SRR36166452_70007	13	242	-	10	Y-47	0			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-048	Vorticella sp.	SRR36166452_72712	110	618	+	23	Y-48	0	1	13	NA	DNA - genus comparison only	3	0	0	0	0	0	0
+Y-049	Vorticella sp.	SRR36166452_74000	7	232	-	10	Y-49	1			NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-050	Vorticella sp.	SRR36166452_7651	397	690	+	13	Y-50	0		8	NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-051	Vorticella sp.	SRR36166452_87947	8	355	+	16	Y-51	0	20	76	NA	DNA - no eligible join	0	0	0	0	0	0	0
+Y-052	Vorticella sp.	SRR36166452_98507	9	340	+	15	Y-52	0	16	49	NA	DNA - no eligible join	0	0	0	0	0	0	0

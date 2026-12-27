@@ -1,0 +1,9 @@
+gg	tier	organism	reference	coordinate_system	validation
+1	development	Epistylis hentscheli	local-data/conjectures/inputs/Epistylis_hentscheli_genome.fasta	Figshare 64130725	Existing structural labels and RNA support key
+153	development	Psammoneis japonica	local-data/generalization/refs/development/153/GCA_008632985.1_ASM863298v1_genomic.fna.gz	GCA_008632985.1	Composition calibration and independent RNA context
+186	development	Neurospora crassa	local-data/generalization/refs/development/186/GCF_000182925.2_NC12_genomic.fna.gz	GCF_000182925.2	Independent junction calls from two conditions
+152	development	Homo sapiens	local-data/hg38-self-host.zip	hg38 autosomes	Population events and separate de novo cohort
+119	holdout	Naegleria gruberi	local-data/generalization/refs/holdout/119/Naegleria_gruberi.medakaRagTag.genome.fasta.gz	medakaRagTag 80dbf265	Author CGmaps with separate bisulfite check
+113	holdout	Neoechinorhynchus agilis	local-data/generalization/refs/holdout/113/GCA_051530055.1_ASM5153005v1_genomic.fna.gz	GCA_051530055.1	RNA junctions with genomic controls
+60	holdout	Adineta vaga	local-data/generalization/refs/holdout/60/GCA_021613535.1_ASM2161353v1_genomic.fna.gz	GCA_021613535.1	AD008 chromosome anchor only until retained alleles are reconstructed
+92	reserve	Alternaria alternata	local-data/generalization/refs/reserve/92/GCA_014751505.1_ASM1475150v1_genomic.fna.gz	GCA_014751505.1	Separate related-task control
